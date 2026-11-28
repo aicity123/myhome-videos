@@ -223,5 +223,32 @@
   "topic": "物件を見る前にやること3つ",
   "source_url": "",
   "metricool": "ok"
+ },
+ {
+  "date": "2026-11-29",
+  "slot": "0800",
+  "id": "rank_loan_eranda_riyuu",
+  "type": "rank",
+  "topic": "住宅ローンを選んだ理由ランキング",
+  "source_url": "https://www.jhf.go.jp/files/topics/4955_ext_99_9.pdf",
+  "metricool": "pending"
+ },
+ {
+  "date": "2026-11-29",
+  "slot": "1200",
+  "id": "rank_qol_sagaru",
+  "type": "rank",
+  "topic": "QOL（生活の質）が下がる家の特徴ランキング",
+  "source_url": "https://prtimes.jp/main/html/rd/p/000000236.000055654.html",
+  "metricool": "pending"
+ },
+ {
+  "date": "2026-11-29",
+  "slot": "1800",
+  "id": "points_kariru_kaeseru",
+  "type": "points",
+  "topic": "借りられる額と返せる額のちがい3つ",
+  "source_url": "",
+  "metricool": "ok"
  }
 ]
