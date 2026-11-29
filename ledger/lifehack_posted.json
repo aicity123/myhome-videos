@@ -120,6 +120,22 @@
    "steps": 0,
    "thumb": 0
   },
+  "metricool": "ok id=446854720（7:30予約。TikTok・YouTubeとも PENDING）"
+ },
+ {
+  "date": "2026-11-30",
+  "slot": "1215",
+  "id": "zukai_reizoko_tsumekata",
+  "topic": "冷蔵室は詰めない・冷凍室は詰める、はなぜ？（電気のむだを減らす3つ）",
+  "source_url": "https://panasonic.jp/life/food/110127.html",
+  "source_url2": "https://www.jema-net.or.jp/living/reizouko/knowledge4.html",
+  "theme": "berry",
+  "variant": {
+   "hook": 1,
+   "compare": 0,
+   "steps": 1,
+   "thumb": 1
+  },
   "metricool": "予約前"
  }
 ]
