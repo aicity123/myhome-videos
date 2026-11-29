@@ -90,5 +90,21 @@
    "thumb": 2
   },
   "metricool": "ok id=444940331"
+ },
+ {
+  "date": "2026-11-29",
+  "slot": "1900",
+  "id": "zukai_sentakuso",
+  "topic": "洗濯機の黒いカスの正体は？（黒カビを防ぐ3つの習慣）",
+  "source_url": "https://panasonic.jp/life/housework/100008.html",
+  "source_url2": "https://panasonic.jp/wash/special/mold.html",
+  "theme": "fresh",
+  "variant": {
+   "hook": 1,
+   "compare": 1,
+   "steps": 1,
+   "thumb": 0
+  },
+  "metricool": "予約前"
  }
 ]
