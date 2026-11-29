@@ -106,5 +106,20 @@
    "thumb": 0
   },
   "metricool": "ok id=446164565（19:00予約。TikTok・YouTubeとも PENDING）"
+ },
+ {
+  "date": "2026-11-30",
+  "slot": "0730",
+  "id": "zukai_tomato",
+  "topic": "トマトは冷蔵庫のどこに入れる？（チルド室ではなく野菜室・長持ちさせる3つの手順）",
+  "source_url": "https://www.kagome.co.jp/vegeday/store/202106/11252/",
+  "theme": "warm",
+  "variant": {
+   "hook": 0,
+   "compare": 0,
+   "steps": 0,
+   "thumb": 0
+  },
+  "metricool": "予約前"
  }
 ]
