@@ -120,7 +120,7 @@
    "steps": 0,
    "thumb": 0
   },
-  "metricool": "ok id=446854720（7:30予約。TikTok・YouTubeとも PENDING）"
+  "metricool": "ok id=446854720（7:30にTikTok・YouTubeとも公開済み）"
  },
  {
   "date": "2026-11-30",
@@ -135,6 +135,21 @@
    "compare": 0,
    "steps": 1,
    "thumb": 1
+  },
+  "metricool": "ok id=446869760（12:15予約。TikTok・YouTubeとも PENDING）"
+ },
+ {
+  "date": "2026-11-30",
+  "slot": "1900",
+  "id": "zukai_kashitsuki",
+  "topic": "加湿器の白い汚れの正体は？（クエン酸で落とす3つの手順）",
+  "source_url": "https://panasonic.jp/life/air/170089.html",
+  "theme": "leaf",
+  "variant": {
+   "hook": 0,
+   "compare": 0,
+   "steps": 0,
+   "thumb": 2
   },
   "metricool": "予約前"
  }
