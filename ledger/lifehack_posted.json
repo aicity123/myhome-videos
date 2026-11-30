@@ -183,5 +183,20 @@
    "thumb": 0
   },
   "metricool": "未予約（Metricool の接続が切れていて予約ツールが使えなかった。動画は lh/20261201/ に配置済み）"
+ },
+ {
+  "date": "2026-12-01",
+  "slot": "1900",
+  "id": "zukai_seidenki",
+  "topic": "重ね着で静電気が起きるのはなぜ？（素材の組み合わせと防ぐ3つのコツ）",
+  "source_url": "https://kaden.watch.impress.co.jp/docs/news/1655875.html",
+  "theme": "fresh",
+  "variant": {
+   "hook": 1,
+   "compare": 1,
+   "steps": 0,
+   "thumb": 1
+  },
+  "metricool": "未予約（Metricool の接続が切れていて予約ツールが使えなかった。動画は lh/20261201/ に配置済み）"
  }
 ]
