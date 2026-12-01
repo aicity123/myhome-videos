@@ -276,6 +276,15 @@
   "type": "rank",
   "topic": "あって良かった住宅設備ランキング",
   "source_url": "https://wakearipro.com/house-equipment-ranking/",
-  "metricool": "ok（予約 id=448690626。自動実行時は認証切れで未予約→10:05 に接続が戻り予約）"
+  "metricool": "ok（予約 id=448723546。18:00→11:30 に前倒し：物件動画を早く出すため）"
+ },
+ {
+  "date": "2026-12-01",
+  "slot": "1115",
+  "id": "rank_kounyu_shikin",
+  "type": "rank",
+  "topic": "家の種類別 購入資金ランキング（住宅市場動向調査 令和7年度）",
+  "source_url": "https://www.mlit.go.jp/report/press/content/002012489.pdf",
+  "metricool": "ok（予約 id=448723419。8:00 の枠が認証切れで出せなかった分を 11:15 に）"
  }
 ]
