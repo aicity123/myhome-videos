@@ -230,5 +230,21 @@
    "thumb": 2
   },
   "metricool": "ok id=450165958"
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "1900",
+  "id": "zukai_kibami",
+  "topic": "白い服が黄ばむのはなぜ？（皮脂の酸化と、防ぐ3つの習慣・しまい洗い）",
+  "source_url": "https://kadenfan.hitachi.co.jp/support/wash/q_a/a87.html",
+  "source_url2": "https://kaden.watch.impress.co.jp/docs/news/1628183.html",
+  "theme": "fresh",
+  "variant": {
+   "hook": 0,
+   "compare": 0,
+   "steps": 1,
+   "thumb": 0
+  },
+  "metricool": "ok id=450188795"
  }
 ]
