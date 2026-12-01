@@ -198,5 +198,21 @@
    "thumb": 1
   },
   "metricool": "ok（予約 id=448702462。自動実行時は認証切れ→12/1 10:20 に手動で予約）"
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "0730",
+  "id": "zukai_tamago_hozon",
+  "topic": "スーパーの卵が常温なのに家では冷蔵するのはなぜ？（結露と長持ちさせる3つの手順）",
+  "source_url": "https://weathernews.jp/news/202403/140145/",
+  "source_url2": "https://panasonic.jp/life/food/110098.html",
+  "theme": "warm",
+  "variant": {
+   "hook": 0,
+   "compare": 0,
+   "steps": 1,
+   "thumb": 2
+  },
+  "metricool": "ok id=450135859"
  }
 ]
