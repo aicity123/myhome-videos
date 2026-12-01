@@ -1,7 +1,7 @@
 {
  "started_at": "2026-12-01T09:02:00+09:00",
  "finished_at": "2026-12-01T09:41:00+09:00",
- "status": "stopped",
+ "status": "done",
  "edu_slots_today": [
   "0800",
   "1800"
@@ -9,7 +9,7 @@
  "slots": {
   "0800": "出さない（作業開始が 9:02 JST で、枠の時刻を過ぎていた）",
   "1200": "作らない（ledger/edu_slots.json に今日の 1200 が無いため）",
-  "1800": "未予約（動画は作成済み・ready_to_post=true：v/20261201/1800_rank_atteyokatta_setsubi.mp4。Metricool の接続が認証切れで拒否され予約できず）"
+  "1800": "予約済み id=448690626 (rank_atteyokatta_setsubi)。自動実行中は Metricool 認証切れで未予約、10:05 JST に接続が戻ったため予約"
  },
  "setup_minutes": 26,
  "errors": [
