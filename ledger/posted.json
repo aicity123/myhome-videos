@@ -268,5 +268,14 @@
   "topic": "LINEで相談するとどうなる？3つの流れ",
   "source_url": "",
   "metricool": "ok"
+ },
+ {
+  "date": "2026-12-01",
+  "slot": "1800",
+  "id": "rank_atteyokatta_setsubi",
+  "type": "rank",
+  "topic": "あって良かった住宅設備ランキング",
+  "source_url": "https://wakearipro.com/house-equipment-ranking/",
+  "metricool": "未予約：Metricool の接続が認証切れで拒否された（要再サインイン）。動画は v/20261201 に配置済み"
  }
 ]

@@ -618,6 +618,17 @@
    "used_date": "",
    "added": "2026-11-30",
    "note": ""
+  },
+  {
+   "id": "t057",
+   "slot": "1800",
+   "bg_set": "area",
+   "topic": "持ち家に住む人が「あって良かった」住宅設備",
+   "source_hint": "訳あり物件買取プロ（AlbaLink）調査",
+   "status": "used",
+   "used_date": "2026-12-01",
+   "added": "2026-12-01",
+   "note": "https://wakearipro.com/house-equipment-ranking/ （2022年10月・500人。PR TIMES 000000022.000055654 でも確認）。動画は作成済みだが Metricool 認証切れで未予約"
   }
  ]
 }
