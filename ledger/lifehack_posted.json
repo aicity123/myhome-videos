@@ -214,5 +214,21 @@
    "thumb": 2
   },
   "metricool": "ok id=450135859"
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "1215",
+  "id": "zukai_kaitou",
+  "topic": "冷凍した鶏肉、常温で解凍しない方がいいのはなぜ？（ドリップとおいしく解凍する3つのコツ）",
+  "source_url": "https://panasonic.jp/life/food/110179.html",
+  "source_url2": "https://panasonic.jp/life/food/110138.html",
+  "theme": "berry",
+  "variant": {
+   "hook": 1,
+   "compare": 0,
+   "steps": 1,
+   "thumb": 2
+  },
+  "metricool": "ok id=450165958"
  }
 ]
