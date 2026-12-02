@@ -289,12 +289,12 @@
  },
  {
   "date": "2026-12-02",
-  "slot": "1800",
+  "slot": "2010",
   "id": "rank_sumai_fuman",
   "type": "rank",
   "topic": "今の住まいの不満ランキング（住宅の個別要素の不満率）",
   "source_url": "https://www.mlit.go.jp/report/press/content/001860010.pdf",
-  "metricool": "ok（予約 id=450412517）"
+  "metricool": "ok（予約 id=450412517）／18:00→20:10 に移動（物件の直後）"
  },
  {
   "date": "2026-12-02",
