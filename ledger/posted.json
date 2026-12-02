@@ -304,5 +304,14 @@
   "topic": "住宅ローン審査で金融機関が考慮する項目ランキング",
   "source_url": "https://www.mlit.go.jp/report/press/content/001991057.pdf",
   "metricool": "ok（予約 id=450418142。8:00の欠け分を13:00に。土屋さんの了承あり）"
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "1950",
+  "id": "rank_chuko_eranda_riyuu",
+  "type": "rank",
+  "topic": "中古一戸建てを選んだ理由ランキング（既存（中古）住宅にした理由・令和7年度住宅市場動向調査）",
+  "source_url": "https://www.mlit.go.jp/report/press/content/002012180.pdf",
+  "metricool": "ok（予約 id=451254298）"
  }
 ]
