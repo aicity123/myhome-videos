@@ -2,7 +2,14 @@
 """物件動画のサムネイル v3（2026-12-02〜）：外観写真を全面に、太い題字2行＋英字の小見出し＋間取りの札＋本人（毎回ちがうポーズ）。
 プロフィールの3列グリッドでは中央の3:4（y 240〜1680）だけが見えるので、題字・人物・価格はその中に収める。
 usage: python3 thumb3.py conf.json
-conf: photo, fx, fy, zoom, l1, l2, en, badge:[上,下], area, price, monthly, pose（例 "8A"）, side（"right"/"left"）, out"""
+conf: photo, fx, zoom, py, l1, l2, en, badge:[上,下], area, price, monthly, pose（例 "8B"）, side（"right"/"left"）, person_h, out
+決まり（2026-12-02 土屋さん指定）：
+- 参考はハウスメーカーの看板サムネ（外観全面＋太い題字2行＋英字の小見出し＋間取りの吹き出し）。
+- 本人を毎回入れる。ポーズは毎回変え、物件の売りに合わせる（直前2本と同じポーズは使わない。ledger/bukken_posted.json の thumb_pose に記録）：
+  車・駐車場・南向きなど「良い」→8 グッド／広いLDK・床暖房など「驚き」→6／価格・月々→5 ポイント／家の紹介→3 手を差し出す（家側に向ける）／
+  間取り・収納→9 説明／駅近・立地→2 手を振る／迷う人向け→7 考える。口を開けたB版を基本にする。
+- 題字は図面にある特長だけ（l1=特長、l2=〜の新築 など）。マイナス要素は入れない。
+- 投稿文のAI注記に「サムネイルの人物」を入れる。本人画像は GitHub assets/wipe/orig/1A〜10B.png（POSES のフォルダに置く）。"""
 import sys, json
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance, ImageChops
 C = json.load(open(sys.argv[1], encoding='utf-8'))
