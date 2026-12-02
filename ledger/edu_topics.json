@@ -229,10 +229,10 @@
    "bg_set": "real",
    "topic": "中古住宅を選んだ理由ランキング",
    "source_hint": "国交省「令和7年度 住宅市場動向調査」(2026-07-17公表) https://www.mlit.go.jp/report/press/house02_hh_000248.html",
-   "status": "unused",
-   "used_date": "",
+   "status": "used",
+   "used_date": "2026-12-03",
    "added": "2026-11-30",
-   "note": ""
+   "note": "19:50枠で使用。出典 https://www.mlit.go.jp/report/press/content/002012180.pdf（2.1.1(7) 既存（中古）住宅にした理由・既存戸建）"
   },
   {
    "id": "t022",
@@ -262,10 +262,10 @@
    "bg_set": "real",
    "topic": "住宅を探すときに使った情報源ランキング",
    "source_hint": "国交省「令和7年度 住宅市場動向調査」(2026-07-17公表) https://www.mlit.go.jp/report/press/house02_hh_000248.html",
-   "status": "unused",
-   "used_date": "",
+   "status": "used",
+   "used_date": "2026-12-03",
    "added": "2026-11-30",
-   "note": ""
+   "note": "20:10枠で使用（分譲戸建の施工者・物件を探した方法）。出典 https://www.mlit.go.jp/report/press/content/002012180.pdf（2.1.2(2)）"
   },
   {
    "id": "t025",
@@ -273,10 +273,10 @@
    "bg_set": "real",
    "topic": "新築を選ばず中古にした理由（中古住宅の購入世帯）",
    "source_hint": "国交省「令和7年度 住宅市場動向調査」(2026-07-17公表) https://www.mlit.go.jp/report/press/house02_hh_000248.html",
-   "status": "unused",
+   "status": "skip",
    "used_date": "",
    "added": "2026-11-30",
-   "note": ""
+   "note": "2026-12-03: t021（中古住宅を選んだ理由）と同じ集計のため見送り"
   },
   {
    "id": "t026",

@@ -313,5 +313,14 @@
   "topic": "中古一戸建てを選んだ理由ランキング（既存（中古）住宅にした理由・令和7年度住宅市場動向調査）",
   "source_url": "https://www.mlit.go.jp/report/press/content/002012180.pdf",
   "metricool": "ok（予約 id=451254298）"
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "2010",
+  "id": "rank_tateuri_mitsuketa",
+  "type": "rank",
+  "topic": "建売を見つけた方法ランキング（分譲戸建住宅の施工者・物件を探した方法・令和7年度住宅市場動向調査）",
+  "source_url": "https://www.mlit.go.jp/report/press/content/002012180.pdf",
+  "metricool": "ok（予約 id=451294839）"
  }
 ]
