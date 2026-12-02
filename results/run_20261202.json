@@ -3,7 +3,7 @@
  "finished_at": "2026-12-02 12:24",
  "status": "done",
  "slots": {
-  "0800": "出さない（動画 rank_loan_shinsa_koumoku は ready_to_post=true で作成・GitHub に配置済みだが、予約時点で 12:02 となり 8:00 を過ぎていたため未予約。Metricool は「Publication date cannot be in the past」）",
+  "0800": "予約済み id=450418142（8:00を過ぎていたため13:00に。土屋さんの了承あり）",
   "1800": "予約済み id=450412517（rank_sumai_fuman）",
   "1200": "edu_slots に無いため対象外"
  },

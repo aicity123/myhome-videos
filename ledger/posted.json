@@ -295,5 +295,14 @@
   "topic": "今の住まいの不満ランキング（住宅の個別要素の不満率）",
   "source_url": "https://www.mlit.go.jp/report/press/content/001860010.pdf",
   "metricool": "ok（予約 id=450412517）"
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "1300",
+  "id": "rank_loan_shinsa_koumoku",
+  "type": "rank",
+  "topic": "住宅ローン審査で金融機関が考慮する項目ランキング",
+  "source_url": "https://www.mlit.go.jp/report/press/content/001991057.pdf",
+  "metricool": "ok（予約 id=450418142。8:00の欠け分を13:00に。土屋さんの了承あり）"
  }
 ]
