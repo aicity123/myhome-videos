@@ -12,16 +12,16 @@ def F(sz, black=True): return ImageFont.truetype(FB if black else FBo, sz)
 TEAL=(26,36,70); INK=(26,36,44); CREAM=(250,247,240); RED=(214,20,40);   # 2026-12-02：サムネイル（青空・赤・白・紺）に色を合わせた
 DELA='/usr/local/share/fonts/extra/DelaGothicOne-Regular.ttf'
 def FD(sz): return ImageFont.truetype(DELA, sz)
+sys.path.insert(0,'/home/claude/tools'); from sign_png import sign_png
+_SG={}
 def sign(d, xy, txt, sz, a=1.0, kind=2):
-    """サムネイルと同じ看板文字。kind=2：赤字＋白ふち＋紺の外ふち／kind=1：白字＋赤ふち＋白の外ふち"""
-    f=FD(sz); A=int(255*a); x,y=xy
-    d.text((x,y+max(3,sz//14)),txt,font=f,fill=(0,0,0,int(110*a)),anchor='mm',stroke_width=max(6,sz//8)+4,stroke_fill=(0,0,0,int(110*a)))
-    if kind==2:
-        d.text(xy,txt,font=f,fill=(120,10,20,A),anchor='mm',stroke_width=max(6,sz//8)+4,stroke_fill=(120,10,20,A))
-        d.text(xy,txt,font=f,fill=(225,30,45,A),anchor='mm',stroke_width=max(6,sz//8),stroke_fill=(255,255,255,A))
-    else:
-        d.text(xy,txt,font=f,fill=(255,255,255,A),anchor='mm',stroke_width=max(5,sz//10)+5,stroke_fill=(255,255,255,A))
-        d.text(xy,txt,font=f,fill=(255,255,255,A),anchor='mm',stroke_width=max(5,sz//10),stroke_fill=(214,20,40,A))
+    """サムネイルと同じ看板文字（SVG を Chrome で描いた PNG を貼る）。kind=2：赤グラデ／kind=1：白＋赤ふち"""
+    k=(txt,sz,kind)
+    if k not in _SG: _SG[k]=sign_png(txt, int(sz*1.0), 'main' if kind==2 else 'sub')
+    g=_SG[k]
+    if a<1: g=g.copy(); g.putalpha(g.getchannel('A').point(lambda v:int(v*a)))
+    im=d._image; x,y=xy
+    im.paste(g,(int(x-g.size[0]/2),int(y-g.size[1]/2)),g)
 OR=(232,120,40); WHITE=(255,255,255)
 
 # ---------- narration timeline ----------
