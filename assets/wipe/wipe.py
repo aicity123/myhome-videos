@@ -17,31 +17,26 @@ def face(p,m):
     mm=mask.point(lambda v:int(v*m))
     return Image.composite(b,a,mm)
 # crop window in tile coords (circle region)
-R0=0.40*T; C0=(T/2,0.47*T)
-# narration envelope
-au,sr=sf.read('/home/claude/bukken6/narr.wav',dtype='float32')
-if au.ndim>1: au=au.mean(1)
-win=int(sr*0.04); hop=sr/FPS
-nfr=int(len(au)/hop)+2
-env=np.zeros(nfr)
-for i in range(nfr):
-    c=int(i*hop); seg=au[max(0,c-win//2):c+win//2]
-    env[i]=np.sqrt((seg**2).mean()) if len(seg) else 0
-ref=np.percentile(env[env>1e-4],90) if (env>1e-4).any() else 1
-env=np.clip(env/ref,0,1.5)
-# mouth: open when loud, with flap (alternate) for long vowels
-mouth=np.zeros(nfr); st=0; hold=0
-for i in range(nfr):
-    on=env[i]>0.18
-    if on:
-        hold+=1
-        target=1.0 if (hold%5)<3 else 0.35   # flap
-        target*=min(1,env[i]/0.6+0.3)
-    else: hold=0; target=0
-    st=st+(target-st)*0.75; mouth[i]=st
-senv=np.convolve(env,np.ones(9)/9,'same')
-# pose schedule  (time, pose)
-SCHED=[(0.0,2),(1.25,3),(2.57,1),(7.11,6),(11.39,5),(13.85,4),(17.49,9),(20.2,4),(22.8,5),(25.66,8),(28.12,1),(30.63,3),(33.40,10)]
+R0=0.43*T; C0=(T/2,0.47*T)
+nfr=0; env=mouth=senv=None; SCHED=[]
+def init(au,sr,sched):
+    global nfr,env,mouth,senv,SCHED
+    SCHED=sched
+    win=int(sr*0.04); hop=sr/FPS
+    nfr=int(len(au)/hop)+2
+    env=np.zeros(nfr)
+    for i in range(nfr):
+        c=int(i*hop); seg=au[max(0,c-win//2):c+win//2]
+        env[i]=np.sqrt((seg**2).mean()) if len(seg) else 0
+    ref=np.percentile(env[env>1e-4],90) if (env>1e-4).any() else 1
+    env=np.clip(env/ref,0,1.5)
+    mouth=np.zeros(nfr); st=0; hold=0
+    for i in range(nfr):
+        if env[i]>0.18:
+            hold+=1; target=(1.0 if (hold%5)<3 else 0.35)*min(1,env[i]/0.6+0.3)
+        else: hold=0; target=0
+        st=st+(target-st)*0.75; mouth[i]=st
+    senv=np.convolve(env,np.ones(9)/9,'same')
 XF=0.18
 def pose_at(t):
     cur=SCHED[0]; prev=None
