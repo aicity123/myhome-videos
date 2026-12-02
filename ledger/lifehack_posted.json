@@ -271,5 +271,30 @@
    "end"
   ],
   "metricool": "ok id=451652657"
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "1215",
+  "id": "zukai_hoon",
+  "topic": "炊飯器で保温したご飯が黄色くなるのはなぜ？（メイラード反応と、おいしさを守る4つのコツ）",
+  "source_url": "https://panasonic.jp/life/food/110131.html ; https://kadenfan.hitachi.co.jp/support/kitchen/q_a/help21.html",
+  "theme": "berry",
+  "variant": {
+   "hook": 2,
+   "compare": 1,
+   "steps": 0,
+   "thumb": 0
+  },
+  "vis": [
+   "hook",
+   "gauge",
+   "zoom",
+   "split",
+   "myth",
+   "checklist",
+   "compare",
+   "end"
+  ],
+  "metricool": "ok id=451675428"
  }
 ]
