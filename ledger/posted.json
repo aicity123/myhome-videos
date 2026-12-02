@@ -286,5 +286,14 @@
   "topic": "家の種類別 購入資金ランキング（住宅市場動向調査 令和7年度）",
   "source_url": "https://www.mlit.go.jp/report/press/content/002012489.pdf",
   "metricool": "ok（予約 id=448753137。締めの顔写真・名前なし v2。8:00 の欠け分）"
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "1800",
+  "id": "rank_sumai_fuman",
+  "type": "rank",
+  "topic": "今の住まいの不満ランキング（住宅の個別要素の不満率）",
+  "source_url": "https://www.mlit.go.jp/report/press/content/001860010.pdf",
+  "metricool": "ok（予約 id=450412517）"
  }
 ]

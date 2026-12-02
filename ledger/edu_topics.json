@@ -629,6 +629,28 @@
    "used_date": "2026-12-01",
    "added": "2026-12-01",
    "note": "https://wakearipro.com/house-equipment-ranking/ （2022年10月・500人）。12/1 18:00 予約済み id=448690626"
+  },
+  {
+   "id": "t058",
+   "slot": "0800",
+   "bg_set": "money",
+   "topic": "住宅ローン審査で金融機関が考慮する項目ランキング",
+   "source_hint": "国交省「令和7年度 民間住宅ローンの実態に関する調査 結果報告書」https://www.mlit.go.jp/report/press/content/001991057.pdf",
+   "status": "unused",
+   "used_date": "",
+   "added": "2026-12-02",
+   "note": "出典確認済み（994機関・1位完済時年齢98.4%）。12/2 0800用に動画を作成済み（v/20261202/0800_rank_loan_shinsa_koumoku.mp4・specs_used/rank_loan_shinsa_koumoku.json）だが、予約しようとした時点で8:00を過ぎていたため未予約。"
+  },
+  {
+   "id": "t059",
+   "slot": "1800",
+   "bg_set": "area",
+   "topic": "今の住まいの不満ランキング（住宅の個別要素の不満率）",
+   "source_hint": "国交省「令和5年住生活総合調査（速報）」",
+   "status": "used",
+   "used_date": "2026-12-02",
+   "added": "2026-12-02",
+   "note": "https://www.mlit.go.jp/report/press/content/001860010.pdf p.32-33。12/2 18:00 予約済み id=450412517"
   }
  ]
 }
