@@ -246,5 +246,30 @@
    "thumb": 0
   },
   "metricool": "ok id=450188795"
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "0730",
+  "id": "zukai_hachimitsu",
+  "topic": "はちみつが白く固まるのはなぜ？（結晶と、元に戻す湯せんのコツ）",
+  "source_url": "https://kensa.coop-kobe.net/naruhodo009.pdf ; https://www.zennoh.or.jp/kn/about/pr/P08%E3%80%80%E3%81%AF%E3%81%A1%E3%81%BF%E3%81%A4%20.pdf",
+  "theme": "sun",
+  "variant": {
+   "hook": 1,
+   "compare": 1,
+   "steps": 0,
+   "thumb": 1
+  },
+  "vis": [
+   "hook",
+   "myth",
+   "zoom",
+   "split",
+   "checklist",
+   "compare",
+   "caution",
+   "end"
+  ],
+  "metricool": "ok id=451652657"
  }
 ]
