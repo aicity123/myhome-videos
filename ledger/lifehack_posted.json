@@ -321,5 +321,28 @@
    "end"
   ],
   "metricool": "ok id=451704765"
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "1215",
+  "id": "kane_bonus_wariai",
+  "topic": "ボーナスが気づけば消えている→入る前に貯める割合を決めて入った日に移す（3割なら5年で120万円）",
+  "source_url": "計算（手取り40万円×年2回・3割または1割を先に分ける・利息なし・金額は仮の例）",
+  "theme": "noir",
+  "variant": {
+   "hook": 2,
+   "compare": 0,
+   "steps": 0,
+   "thumb": 1
+  },
+  "vis": [
+   "hook",
+   "story",
+   "line",
+   "checklist",
+   "end"
+  ],
+  "account": "金のなるき",
+  "metricool": "予約前"
  }
 ]
