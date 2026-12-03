@@ -198,9 +198,11 @@ def scene(s, tt, lt, dur):
         # 高倉：上空からの映像の元データが残っていないため、前回の動画の同じ場面（ピン・字幕・出典入り）を使う。右上の札は消してある
         n=min(160,int(lt*FPS)); im=Image.open(B+f'fr3/o{n+1:04d}.jpg').convert('RGB')
         # 2026-12-03：古い動画に焼き込まれた札・字幕・出典（安全な範囲の外）をぼかして消し、安全な位置に描き直す
-        bl=im.filter(ImageFilter.GaussianBlur(26))
-        im.paste(bl.crop((0,90,720,240)),(0,90)); im.paste(bl.crop((0,1460,W,H)),(0,1460))
-        d=ImageDraw.Draw(im,'RGBA'); d.rectangle([0,1460,W,H],fill=(0,0,0,70))
+        # ぼかし（モザイクに見える）はやめ、上下を暗いグラデーションで覆う
+        g=np.asarray(im).astype(np.float32); ys=np.arange(H)[:,None,None]
+        al=np.clip((405-ys)/60,0,1)+np.clip((ys-1440)/60,0,1); al=np.clip(al,0,1)
+        im=Image.fromarray((g*(1-al)+np.array([10,14,22],np.float32)*al).astype(np.uint8))
+        d=ImageDraw.Draw(im,'RGBA')
         badge(im,d,tt); subtitle(d,tt)
         footer(d,['出典：国土地理院（空中写真・衛星画像を加工して作成）／データソース：Landsat8画像（GSI,TSIC,GEO Grid/AIST）、海底地形（GEBCO）　※徒歩分数は販売図面の記載によります。'])
         return im
