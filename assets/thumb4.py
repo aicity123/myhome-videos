@@ -2,6 +2,7 @@
 """物件動画のサムネイル v4（2026-12-02〜）：文字を HTML/CSS で描いて Chrome で画像にする（グラデーション文字・三重の縁どり・立体の押し出し）。
 conf は thumb3.py と同じ（photo, fx, zoom, py, l1, l2, en, badge, area, price, monthly, pose, side, person_h, out）。
 usage: python3 thumb4.py conf.json"""
+# 2026-12-03：プロフィールの一覧はTikTok・Instagramとも縦3:4に切られる（上下240pxずつ）。文字・札・価格・人物は y 270〜1650 に収める
 import sys, json, os, base64, subprocess, tempfile, io
 from PIL import Image
 C = json.load(open(sys.argv[1], encoding='utf-8'))
@@ -50,19 +51,19 @@ body{{width:{W}px;height:{H}px;overflow:hidden;position:relative;font-family:Del
 .sg{{position:absolute;left:0;overflow:visible}}
 .l1{{position:absolute;left:0;right:0;color:transparent;paint-order:stroke fill;-webkit-text-stroke-linejoin:round}}
 .grad{{background:linear-gradient(180deg,#ffb36b 0%,#ff5a3c 38%,#e0102c 70%,#a80018 100%);-webkit-background-clip:text;background-clip:text;color:transparent}}
-.en{{position:absolute;top:{690 if l2s>110 else 680}px;left:0;right:0;text-align:center;font:700 32px 'Noto Sans CJK JP';color:#fff;text-shadow:0 2px 6px rgba(0,0,0,.6)}}
-.badge{{position:absolute;top:236px;right:36px;width:236px;height:150px;background:#fff;border:7px solid #1a2446;border-radius:22px;transform:rotate(7deg);box-shadow:0 10px 18px rgba(0,0,0,.3);text-align:center}}
+.en{{position:absolute;top:{740 if l2s>110 else 730}px;left:0;right:0;text-align:center;font:700 32px 'Noto Sans CJK JP';color:#fff;text-shadow:0 2px 6px rgba(0,0,0,.6)}}
+.badge{{position:absolute;top:282px;right:40px;width:236px;height:150px;background:#fff;border:7px solid #1a2446;border-radius:22px;transform:rotate(7deg);box-shadow:0 10px 18px rgba(0,0,0,.3);text-align:center}}
 .b1{{font-size:50px;color:#1a2446;margin-top:14px;line-height:1}}.b2{{font-size:52px;color:#d6142a;line-height:1.15}}
 .tail{{position:absolute;left:30px;bottom:-34px;width:0;height:0;border-left:16px solid transparent;border-right:24px solid transparent;border-top:34px solid #1a2446}}
-.person{{position:absolute;bottom:{H-1690}px;{pl};height:{PHt}px;{flip}filter:drop-shadow(0 0 0 #fff) drop-shadow(6px 0 0 #fff) drop-shadow(-6px 0 0 #fff) drop-shadow(0 6px 0 #fff) drop-shadow(0 -6px 0 #fff) drop-shadow(0 14px 18px rgba(0,0,0,.45))}}
-.area{{position:absolute;top:1438px;background:rgba(26,36,70,.92);color:#fff;font:900 44px 'Noto Sans CJK JP';padding:6px 26px 10px;border-radius:40px}}
-.price{{position:absolute;top:1526px;padding:4px 26px 12px;border-radius:26px;border:6px solid #fff;background:linear-gradient(180deg,#ff5a46,#c8001e);box-shadow:0 10px 16px rgba(0,0,0,.35);color:#fff}}
+.person{{position:absolute;bottom:{H-1650}px;{pl};height:{PHt}px;{flip}filter:drop-shadow(0 0 0 #fff) drop-shadow(6px 0 0 #fff) drop-shadow(-6px 0 0 #fff) drop-shadow(0 6px 0 #fff) drop-shadow(0 -6px 0 #fff) drop-shadow(0 14px 18px rgba(0,0,0,.45))}}
+.area{{position:absolute;top:1366px;background:rgba(26,36,70,.92);color:#fff;font:900 44px 'Noto Sans CJK JP';padding:6px 26px 10px;border-radius:40px}}
+.price{{position:absolute;top:1450px;padding:4px 26px 12px;border-radius:26px;border:6px solid #fff;background:linear-gradient(180deg,#ff5a46,#c8001e);box-shadow:0 10px 16px rgba(0,0,0,.35);color:#fff}}
 .pn{{font-size:92px;line-height:1}}.pu{{font-size:44px;margin-left:4px}}
-.mon{{position:absolute;top:1662px;font:900 40px 'Noto Sans CJK JP';color:#fff;text-shadow:0 0 6px #1a2446,0 0 6px #1a2446,0 3px 4px #000}}
+.mon{{position:absolute;top:1584px;font:900 40px 'Noto Sans CJK JP';color:#fff;text-shadow:0 0 6px #1a2446,0 0 6px #1a2446,0 3px 4px #000}}
 </style></head><body>
 <div class="bg"></div><div class="veil"></div>
-{sign_html(C['l1'], l1s, 405, 'sub')}
-{sign_html(C['l2'], l2s, 540, 'main')}
+{sign_html(C['l1'], l1s, 455, 'sub')}
+{sign_html(C['l2'], l2s, 590, 'main')}
 <div class="en">{C.get('en','')}</div>
 {badge}
 <img class="person" src="{b64(pe,'PNG')}">

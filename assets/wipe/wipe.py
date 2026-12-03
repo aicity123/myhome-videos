@@ -2,7 +2,7 @@ import numpy as np, soundfile as sf, math
 from PIL import Image, ImageDraw, ImageFilter
 WD='/home/claude/bukken6/wipe/'
 T=600; FPS=30
-CX,CY,D=945,170,236          # wipe center / diameter on 1080x1920
+CX,CY,D=868,362,210          # 2026-12-03：TikTokの画面（検索バー・右のボタン・端の切れ）に重ならない位置へ
 SS=2                          # supersample
 MX,MY=T/2,0.36*T+0.245*0.29*T
 # pose assets
@@ -80,7 +80,7 @@ def draw(im,t):
     out.putalpha(sh); out=Image.composite(Image.new('RGBA',out.size,(0,0,0,255)),Image.new('RGBA',out.size,(0,0,0,0)),sh)
     d=ImageDraw.Draw(out)
     d.ellipse([20*SS,20*SS,20*SS+Dr,20*SS+Dr],fill=(255,255,255,255))
-    d.ellipse([20*SS+4*SS,20*SS+4*SS,20*SS+Dr-4*SS,20*SS+Dr-4*SS],fill=(0,144,135,255))
+    d.ellipse([20*SS+4*SS,20*SS+4*SS,20*SS+Dr-4*SS,20*SS+Dr-4*SS],fill=(214,20,40,255))
     out.alpha_composite(card,(20*SS+ring,20*SS+ring))
     fs=int(out.size[0]/SS*esc)
     out=out.resize((fs,fs),Image.LANCZOS)

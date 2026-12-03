@@ -4,7 +4,7 @@ sys.path.insert(0,'/home/claude/bukken6/wipe'); import wipe
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 W, H, FPS = 1080, 1920, 30
-B = '/home/claude/bukken6/'
+B = '/home/claude/bukken5/'
 PUB = '/home/claude/studio/tour/public/'
 FB = '/usr/share/fonts/opentype/noto/NotoSansCJK-Black.ttc'
 FBo = '/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc'
@@ -23,12 +23,16 @@ def sign(d, xy, txt, sz, a=1.0, kind=2):
     im=d._image; x,y=xy
     im.paste(g,(int(x-g.size[0]/2),int(y-g.size[1]/2)),g)
 OR=(232,120,40); WHITE=(255,255,255)
+# 2026-12-03 TikTokの安全な範囲（1080x1920）：上は検索バーの下 y>=262、下は投稿文の上 y<=1600、
+# 左右は縦長スマホで約100pxずつ切れる→ x 100〜980。右のボタン列（y 900〜1700）は x<=880
+SL, SR_, SRB, ST, SB = 100, 980, 880, 262, 1600
+SUB_Y = 1360
 
 # ---------- narration timeline ----------
-NA = ['k00','k01','f02','f03','f04','k02','h01','f07','k03','k04','f09','f10']
+NA = ['k00','k01','f02','f03','f04','k02','h01','k05','k03','k04','f09','f10']
 POSE = [2,1,6,7,5,9,5,1,9,8,5,10]
-SUB = ['今回は、\nこちらの物件をご紹介します。','大和市下鶴間の新築一戸建て。\n駐車場は3台です。','価格は、5,399万円。\n月々15万円台です。','今の家賃と、\n比べてみてください。',
-       '間取りは4LDK。\n土地は、35坪あります。','リビングは、約16.9帖です。','つきみ野駅まで、\n歩いて20分です。','南向きの角地で、\n日当たり良好です。',
+SUB = ['今回は、\nこちらの物件をご紹介します。','藤沢市高倉の新築一戸建てです。\n駐車場は、横に並べて3台です。','価格は、5,799万円。\n月々16万円台です。','今の家賃と、\n比べてみてください。',
+       '間取りは4LDK。\n土地は、40坪あります。','リビングは、約20.9帖です。','長後駅まで、\n歩いて10分です。','ウォークインクローゼットも、\nついています。',
        'ほかにも、庭付き・駐車場2台以上の\n物件をご紹介しています。','見逃さないように、\nぜひフォローしてください。','図面がほしい方は、\n「図面」とコメントしてください。','無理な営業は、しません。']
 SCENE_OF = [0,0,1,1,2,2,3,4,4,4,5,5]
 PAD_AFTER = {0:0.25, 1:0.35, 2:0.35, 3:2.7, 4:0.45, 5:1.6}   # extra time at scene end
@@ -75,29 +79,39 @@ photo_bg = Image.blend(photo_bg, Image.new('RGB',(W,H),INK), 0.45)
 
 def badge(im, d, tt):
     # 販売中 badge (always)
-    pill(d,(36,120,330,206),RED+(255,))
-    text_c(d,(183,160),'販売中',F(52),WHITE)
-    pill(d,(346,134,596,194),(0,0,0,150))
-    text_c(d,(471,162),'11月30日時点',F(28,False),WHITE)
+    pill(d,(SL,ST,SL+210,ST+68),RED+(255,))
+    text_c(d,(SL+105,ST+33),'販売中',F(44),WHITE)
+    pill(d,(SL+222,ST+10,SL+432,ST+58),(0,0,0,150))
+    text_c(d,(SL+327,ST+33),'11月30日時点',F(26,False),WHITE)
 
 def subtitle(d, tt):
     for i,st in enumerate(starts):
         if st-0.02 <= tt < st+durs[i]+0.10:
             a = ease((tt-st)/0.12)
-            y = 1600 + int((1-a)*18)
-            f = F(52)
-            lines = SUB[i].split('\n'); lh=72
+            y = SUB_Y + int((1-a)*14)
+            lines = SUB[i].split('\n'); fs=52
+            while fs>36 and max(d.textlength(l,font=F(fs)) for l in lines) > (SRB-SL-120): fs-=2
+            f = F(fs); lh=int(fs*1.38)
             wmax = max(d.textlength(l,font=f) for l in lines); hh = lh*len(lines)
-            pill(d,(W/2-wmax/2-32, y-hh/2-16, W/2+wmax/2+32, y+hh/2+16),(26,36,70,int(200*a)),r=24)
+            cx=(SL+SRB)/2
+            pill(d,(cx-wmax/2-30, y-hh/2-14, cx+wmax/2+30, y+hh/2+14),(26,36,70,int(205*a)),r=22)
             for k,l in enumerate(lines):
-                text_c(d,(W/2, y-hh/2+lh/2+k*lh),l,f,(255,255,255,int(255*a)))
+                text_c(d,(cx, y-hh/2+lh/2+k*lh),l,f,(255,255,255,int(255*a)))
             break
 
 def footer(d, lines):
     if not any('人物' in l for l in lines): lines=lines+['※人物のアニメーションは、AIで作成したイメージです。']
-    hh = 20+34*len(lines)
-    d.rectangle([0,H-hh,W,H],fill=(0,0,0,165))
-    for k,l in enumerate(lines): d.text((24,H-hh+10+k*34),l,font=F(23,False),fill=(255,255,255,235))
+    f=F(21,False); mw=SRB-SL-24; out=[]
+    lines=[''.join(x.replace('　','') for x in lines if '人物' not in x or x==lines[0])]+[x for x in lines[1:] if '人物' in x and x.startswith('※')]
+    for l in lines:                      # 安全な幅で折り返す（元の改行は無視してつなげる）
+        cur=''
+        for ch in l.replace('　',''):
+            if d.textlength(cur+ch,font=f)>mw: out.append(cur); cur='　'+ch
+            else: cur+=ch
+        if cur: out.append(cur)
+    hh = 16+29*len(out)
+    pill(d,(SL,SB-hh,SRB,SB),(0,0,0,150),r=12)
+    for k,l in enumerate(out): d.text((SL+12,SB-hh+8+k*29),l,font=f,fill=(255,255,255,235))
 
 def paste_fit(base, img, box, radius=28, border=8):
     x0,y0,x1,y1=box; w=x1-x0; h=y1-y0
@@ -111,7 +125,7 @@ def paste_fit(base, img, box, radius=28, border=8):
 # aerial
 AER_N = 270
 def aerial(n): return Image.open(B+f'fr/f{n:04d}.jpg').convert('RGB')
-PINS=[(579,1323,'現地（下鶴間）',None,TEAL,0.0,'up'),(198,597,'つきみ野駅','徒歩20分',OR,0.3,'up'),(353,679,'北大和小学校','徒歩15分',OR,0.6,'down'),(879,530,'南町田グランベリーパーク駅','徒歩22分',OR,0.9,'up')]
+PINS=[(713,797,'現地（高倉）',None,TEAL,0.0,'up'),(223,998,'長後駅','徒歩10分',OR,0.3,'down'),(483,701,'長後小学校','徒歩9分',OR,0.6,'up'),(772,1286,'高倉中学校','徒歩10分',OR,0.9,'down')]
 
 def scene(s, tt, lt, dur):
     """lt: local time in scene, returns PIL RGB"""
@@ -121,92 +135,79 @@ def scene(s, tt, lt, dur):
         # 2026-12-02：広告っぽい箱・札をやめ、普通の投稿風の白文字＋黒ふちに
         if lt<st:
             a=ease(lt/0.2)
-            sign(d,(540,330),'今回ご紹介する物件',64,a,kind=1)
+            sign(d,(500,560),'今回ご紹介する物件',60,a,kind=1)
         else:
             a=ease((lt-st)/0.2)
-            sign(d,(540,300),'大和市 下鶴間',78,a,kind=2)
-            sign(d,(540,395),'新築一戸建て・駐車場3台',46,a,kind=1)
+            sign(d,(500,545),'藤沢市 高倉',74,a,kind=2)
+            sign(d,(500,635),'新築一戸建て・駐車場3台',44,a,kind=1)
         if lt>=st:
             b=ease((lt-st)/0.22); sc=1.25-0.25*b
-            pill(d,(540-170*sc,470-38*sc,540+170*sc,470+38*sc),RED+(int(245*b),),r=int(38*sc),outline=(255,255,255,int(255*b)),width=5)
-            text_c(d,(540,466),'新築  販売中',F(int(46*sc)),(255,255,255,int(255*b)))
+            pill(d,(500-160*sc,725-36*sc,500+160*sc,725+36*sc),RED+(int(245*b),),r=int(36*sc),outline=(255,255,255,int(255*b)),width=5)
+            text_c(d,(500,721),'新築  販売中',F(int(44*sc)),(255,255,255,int(255*b)))
         subtitle(d,tt)
         footer(d,['※夜の様子と照明、人物のアニメーションは、AIで作成したイメージです。','　実際とは異なります。'])
         return im
     if s==1:
         im=photo_bg.copy(); z=1.0+0.05*(lt/dur)
-        pw=1000; ph=int(pw*photo.size[1]/photo.size[0])
-        zw,zh=int(photo.size[0]/z),int(photo.size[1]/z); cx,cy=photo.size[0]//2,photo.size[1]//2
+        pw=SR_-SL; ph=560
+        zh=int(photo.size[0]*ph/pw/z); zw=int(photo.size[0]/z); cx,cy=photo.size[0]//2,photo.size[1]//2
         crop=photo.crop((cx-zw//2,cy-zh//2,cx+zw//2,cy+zh//2))
-        paste_fit(im,crop,(40,300,40+pw,300+ph)); d=ImageDraw.Draw(im,'RGBA')
-        pill(d,(60,318,470,378),(0,0,0,170)); text_c(d,(265,346),'実際の外観写真',F(30,False),WHITE)
-        a=ease(lt/0.3); y0=1190+int((1-a)*30)
-        pill(d,(40,y0,1040,y0+300),(255,255,255,int(245*a)),r=36)
-        pill(d,(70,y0+26,300,y0+88),RED+(int(255*a),)); text_c(d,(185,y0+55),'南角地',F(40),(255,255,255,int(255*a)))
-        d.text((330,y0+18),'新築一戸建て・全1棟',font=F(34,False),fill=INK+(int(255*a),))
-        d.text((70,y0+128),'5,399',font=FD(96),fill=RED+(int(255*a),)); w1=d.textlength('5,399',font=FD(96))
-        d.text((70+w1+10,y0+170),'万円',font=F(60),fill=INK+(int(255*a),)); d.text((70+w1+18,y0+244),'（税込）',font=F(26,False),fill=INK+(int(255*a),))
+        PY=ST+88; paste_fit(im,crop,(SL,PY,SL+pw,PY+ph)); d=ImageDraw.Draw(im,'RGBA')
+        pill(d,(SL+16,PY+16,SL+330,PY+70),(0,0,0,170)); text_c(d,(SL+173,PY+43),'実際の外観写真',F(28,False),WHITE)
+        a=ease(lt/0.3); y0=PY+ph+24+int((1-a)*30)
+        pill(d,(SL,y0,SRB,y0+250),(255,255,255,int(245*a)),r=32)
+        pill(d,(SL+24,y0+22,SL+220,y0+78),RED+(int(255*a),)); text_c(d,(SL+122,y0+49),'ZEH水準',F(32),(255,255,255,int(255*a)))
+        d.text((SL+240,y0+20),'新築一戸建て・全1棟',font=F(30,False),fill=INK+(int(255*a),))
+        d.text((SL+24,y0+104),'5,799',font=FD(84),fill=RED+(int(255*a),)); w1=d.textlength('5,799',font=FD(84))
+        d.text((SL+24+w1+8,y0+142),'万円',font=F(50),fill=INK+(int(255*a),)); d.text((SL+24+w1+12,y0+204),'（税込）',font=F(22,False),fill=INK+(int(255*a),))
         st=starts[2]-scene_start[1]+1.9
         b=ease((lt-st)/0.25)
         if b>0:
-            pill(d,(610,y0+110,1010,y0+270),TEAL+(int(255*b),),r=30)
-            text_c(d,(810,y0+148),'月々',F(40),(255,255,255,int(255*b))); text_c(d,(810,y0+216),'15万円台',F(76),(255,255,255,int(255*b)))
+            pill(d,(SRB-300,y0+96,SRB-20,y0+232),TEAL+(int(255*b),),r=28)
+            text_c(d,(SRB-160,y0+128),'月々',F(34),(255,255,255,int(255*b))); text_c(d,(SRB-160,y0+188),'16万円台',F(60),(255,255,255,int(255*b)))
         badge(im,d,tt); subtitle(d,tt)
-        footer(d,['※月々の支払いは、5,399万円を金利1％・35年・頭金なし・ボーナス払いなしで','　借りた場合の試算（月152,406円）です。金利や審査の結果により変わります。'])
+        footer(d,['※月々の支払いは、5,799万円を金利1％・35年・頭金なし・ボーナス払いなしで','　借りた場合の試算（月163,697円）です。金利や審査の結果により変わります。'])
         return im
     if s==2:
         im=Image.new('RGB',(W,H),CREAM); d=ImageDraw.Draw(im,'RGBA')
         d.rectangle([0,0,W,236],fill=TEAL)
         a=ease(lt/0.3)
-        mw=1000; mh=int(mw*madori.size[1]/madori.size[0])
-        paste_fit(im,madori,(40,330,40+mw,330+mh),radius=24,border=6); d=ImageDraw.Draw(im,'RGBA')
-        pill(d,(40,250,300,318),INK); text_c(d,(170,282),'4LDK',F(38),WHITE)
-        y=330+mh+26
+        MY0=ST+150; mh=1240-330-24-MY0; mw=int(mh*madori.size[0]/madori.size[1])
+        paste_fit(im,madori,(SL+6,MY0,SL+6+mw,MY0+mh),radius=24,border=6); d=ImageDraw.Draw(im,'RGBA')
+        pill(d,(SL,ST+84,SL+600,ST+140),INK); text_c(d,(SL+300,ST+112),'4LDK＋ウォークインクローゼット',F(32),WHITE)
+        y=MY0+mh+24
         ap=ease((lt-0.1)/0.25)
-        pill(d,(40,y,1040,y+72),(255,255,255,int(255*ap)),r=18,outline=TEAL+(int(255*ap),),width=3)
-        pill(d,(48,y+8,168,y+64),TEAL+(int(255*ap),),r=14); text_c(d,(108,y+34),'交通',F(32),(255,255,255,int(255*ap)))
-        d.text((182,y+13),'東急田園都市線「つきみ野」駅 徒歩20分',font=F(31),fill=INK+(int(255*ap),))
+        pill(d,(SL,y,SRB,y+72),(255,255,255,int(255*ap)),r=18,outline=TEAL+(int(255*ap),),width=3)
+        pill(d,(SL+8,y+8,SL+108,y+64),TEAL+(int(255*ap),),r=14); text_c(d,(SL+58,y+34),'交通',F(28),(255,255,255,int(255*ap)))
+        d.text((SL+120,y+15),'小田急江ノ島線「長後」駅 徒歩10分',font=F(29),fill=INK+(int(255*ap),))
         y+=86
-        chips=[('土地','117.88㎡（35.65坪）'),('建物','93.58㎡（28.30坪）'),('LDK','約16.9帖'),('駐車','3台（配置図）'),('完成','2026年9月'),('立地','南角地・日当たり良好')]
+        chips=[('土地','132.57㎡（40.10坪）'),('LDK','約17.6帖＋約3.3帖'),('建物','105.47㎡（31.90坪）'),('駐車','並列3台可'),('完成','2026年8月'),('設備','床暖房・食洗機')]
+        CW=[(SL,SL+420),(SL+432,SRB)]
         for k,(a1,b1) in enumerate(chips):
-            col=k%2; row=k//2; x=40+col*510; yy=y+row*86
+            col=k%2; row=k//2; x0,x1=CW[col]; yy=y+row*86
             ap=ease((lt-0.15-0.08*k)/0.25)
-            pill(d,(x,yy,x+490,yy+72),(255,255,255,int(255*ap)),r=18,outline=TEAL+(int(255*ap),),width=3)
-            pill(d,(x+8,yy+8,x+128,yy+64),TEAL+(int(255*ap),),r=14); text_c(d,(x+68,yy+34),a1,F(32),(255,255,255,int(255*ap)))
-            d.text((x+142,yy+(12 if len(b1)<12 else 15)),b1,font=F(34 if len(b1)<12 else 30),fill=INK+(int(255*ap),))
+            pill(d,(x0,yy,x1,yy+72),(255,255,255,int(255*ap)),r=18,outline=TEAL+(int(255*ap),),width=3)
+            pill(d,(x0+8,yy+8,x0+98,yy+64),TEAL+(int(255*ap),),r=14); text_c(d,(x0+53,yy+34),a1,F(26),(255,255,255,int(255*ap)))
+            fs=30
+            while fs>20 and d.textlength(b1,font=F(fs))>x1-x0-120: fs-=1
+            d.text((x0+108,yy+36),b1,font=F(fs),fill=INK+(int(255*ap),),anchor='lm')
         badge(im,d,tt); subtitle(d,tt)
-        footer(d,['※間取り図・面積は販売図面によるものです。図面と現況が異なる場合は現況を優先します。'])
+        footer(d,['※間取り図・面積は販売図面によるものです。図面と現況が異なる場合は現況を優先します。駐車は車種によります。'])
         return im
     if s==3:
-        zoomT=2.0
-        if lt<zoomT: n=int(easeio(lt/zoomT)**0.9*180)
-        else: n=min(AER_N-1,180+int((lt-zoomT)*FPS))
-        n=max(0,min(AER_N-1,n)); im=aerial(n); d=ImageDraw.Draw(im,'RGBA')
-        pill(d,(586,236,826,300),(0,0,0,160)); text_c(d,(706,267),'学区と周辺',F(38),WHITE)
-        for (x,y,t1,t2,col,dl,side) in PINS:
-            a=ease((lt-zoomT-dl)/0.3)
-            if a<=0: continue
-            A=int(255*a); r=int(24+(1-a)*46)
-            d.ellipse([x-r,y-r,x+r,y+r],outline=col+(A,),width=9); d.ellipse([x-10,y-10,x+10,y+10],fill=(255,255,255,A))
-            f2=F(44); f3=F(32,False)
-            w1=d.textlength(t1,font=f2); w2=d.textlength(t2,font=f3) if t2 else 0; bw=max(w1,w2)+44; bh=70+(46 if t2 else 0)
-            bx=x-bw/2; by=(y-44-bh) if side=='up' else (y+44)
-            bx=max(16,min(W-16-bw,bx))
-            d.rounded_rectangle([bx,by,bx+bw,by+bh],18,fill=col+(int(240*a),))
-            d.text((bx+22,by+6),t1,font=f2,fill=(255,255,255,A))
-            if t2: d.text((bx+22,by+62),t2,font=f3,fill=(255,255,255,A))
-        a=ease((lt-zoomT-1.1)/0.3)
-        if a>0:
-            pill(d,(36,226,560,336),(255,255,255,int(238*a)),r=20)
-            d.text((56,236),'宿公園 徒歩2分',font=F(30,False),fill=INK+(int(255*a),))
-            d.text((56,282),'つきみ野中学校 徒歩23分',font=F(30,False),fill=INK+(int(255*a),))
+        # 高倉：上空からの映像の元データが残っていないため、前回の動画の同じ場面（ピン・字幕・出典入り）を使う。右上の札は消してある
+        n=min(160,int(lt*FPS)); im=Image.open(B+f'fr3/o{n+1:04d}.jpg').convert('RGB')
+        # 2026-12-03：古い動画に焼き込まれた札・字幕・出典（安全な範囲の外）をぼかして消し、安全な位置に描き直す
+        bl=im.filter(ImageFilter.GaussianBlur(26))
+        im.paste(bl.crop((0,90,720,240)),(0,90)); im.paste(bl.crop((0,1460,W,H)),(0,1460))
+        d=ImageDraw.Draw(im,'RGBA'); d.rectangle([0,1460,W,H],fill=(0,0,0,70))
         badge(im,d,tt); subtitle(d,tt)
-        footer(d,['出典：国土地理院（空中写真・衛星画像を加工して作成）／データソース：Landsat8画像','（GSI,TSIC,GEO Grid/AIST）, 海底地形（GEBCO）　※徒歩分数は販売図面の記載によります。'])
+        footer(d,['出典：国土地理院（空中写真・衛星画像を加工して作成）／データソース：Landsat8画像（GSI,TSIC,GEO Grid/AIST）、海底地形（GEBCO）　※徒歩分数は販売図面の記載によります。'])
         return im
     if s==4:
-        ct=min(lt*0.9,7.9); im=Image.fromarray(KEN[min(len(KEN)-1,int(ct*24))]).copy(); d=ImageDraw.Draw(im,'RGBA')
+        ct=min(lt*0.75,7.9); im=Image.fromarray(KEN[min(len(KEN)-1,int(ct*24))]).copy(); d=ImageDraw.Draw(im,'RGBA')
         a=ease(lt/0.25)
-        sign(d,(540,360),'南向きの角地',62,a,kind=2); sign(d,(540,445),'日当たり良好',46,a,kind=1)
+        sign(d,(500,560),'ZEH水準の省エネ住宅',56,a,kind=2); sign(d,(500,645),'床暖房つき',44,a,kind=1)
         st=starts[7]-scene_start[4]+1.25
         if lt>=st:
             b=ease((lt-st)/0.22); sc=1.25-0.25*b; b=b*(1-ease((lt-(starts[8]-scene_start[4]))/0.3))
@@ -217,24 +218,25 @@ def scene(s, tt, lt, dur):
     if s==5:
         im=Image.new('RGB',(W,H),TEAL); d=ImageDraw.Draw(im,'RGBA')
         a=ease(lt/0.3)
-        lw=420; lh=int(lw*logo_w.size[1]/logo_w.size[0]); im.paste(logo_w.resize((lw,lh)),((W-lw)//2,236),logo_w.resize((lw,lh))); d=ImageDraw.Draw(im,'RGBA')
-        y0=330+int((1-a)*30)
-        pill(d,(50,y0,1030,y0+470),(255,255,255,int(250*a)),r=44)
-        text_c(d,(540,y0+70),'この家の図面がほしい方は',F(50),INK+(int(255*a),))
-        pill(d,(170,y0+130,910,y0+300),RED+(int(255*a),),r=40); text_c(d,(540,y0+208),'「図面」',F(120),(255,255,255,int(255*a)))
-        text_c(d,(540,y0+362),'とコメントしてください',F(58),INK+(int(255*a),))
-        text_c(d,(540,y0+426),'図面と、月々の支払い内訳をお送りします',F(32,False),INK+(int(255*a),))
+        CXs=(SL+SRB)//2
+        lw=340; lh=int(lw*logo_w.size[1]/logo_w.size[0]); im.paste(logo_w.resize((lw,lh)),(CXs-lw//2,ST+92),logo_w.resize((lw,lh))); d=ImageDraw.Draw(im,'RGBA')
+        y0=ST+92+lh+26+int((1-a)*30)
+        pill(d,(SL,y0,SRB,y0+430),(255,255,255,int(250*a)),r=40)
+        text_c(d,(CXs,y0+64),'この家の図面がほしい方は',F(44),INK+(int(255*a),))
+        pill(d,(CXs-280,y0+118,CXs+280,y0+272),RED+(int(255*a),),r=36); text_c(d,(CXs,y0+190),'「図面」',F(108),(255,255,255,int(255*a)))
+        text_c(d,(CXs,y0+330),'とコメントしてください',F(50),INK+(int(255*a),))
+        text_c(d,(CXs,y0+390),'図面と、月々の支払い内訳をお送りします',F(28,False),INK+(int(255*a),))
         # agent card
-        b=ease((lt-0.35)/0.3); y1=860
-        pill(d,(50,y1,1030,y1+300),(255,255,255,int(250*b)),r=44)
-        av=avatar.resize((220,220)); m=Image.new('L',(220,220),0); ImageDraw.Draw(m).ellipse([0,0,220,220],fill=int(255*b)); im.paste(av,(90,y1+40),m); d=ImageDraw.Draw(im,'RGBA')
-        d.text((350,y1+52),'TERASS所属のエージェントが対応します',font=F(34,False),fill=INK+(int(255*b),))
-        pill(d,(350,y1+124,990,y1+236),TEAL+(int(255*b),)); text_c(d,(670,y1+176),'押し売りはしません',F(58),(255,255,255,int(255*b)))
+        b=ease((lt-0.35)/0.3); y1=y0+446
+        pill(d,(SL,y1,SRB,y1+250),(255,255,255,int(250*b)),r=40)
+        av=avatar.resize((180,180)); m=Image.new('L',(180,180),0); ImageDraw.Draw(m).ellipse([0,0,180,180],fill=int(255*b)); im.paste(av,(SL+24,y1+35),m); d=ImageDraw.Draw(im,'RGBA')
+        d.text((SL+224,y1+44),'TERASS所属のエージェントが対応します',font=F(25,False),fill=INK+(int(255*b),))
+        pill(d,(SL+224,y1+110,SRB-24,y1+206),TEAL+(int(255*b),)); text_c(d,(SL+224+(SRB-24-SL-224)//2,y1+156),'押し売りはしません',F(46),(255,255,255,int(255*b)))
         # company info
         c=ease((lt-0.6)/0.3)
         info=['株式会社TERASS','東京都渋谷区神宮前六丁目12番20号 J6Front 6階','国土交通大臣(1)第10125号｜取引態様：仲介']
-        for k,l in enumerate(info): text_c(d,(540,1232+k*52),l,F(40 if k==0 else 32, k==0),(255,255,255,int(255*c)))
-        pill(d,(36,120,330,206),RED+(255,)); text_c(d,(183,160),'販売中',F(52),WHITE)
+        for k,l in enumerate(info): text_c(d,(CXs,y1+282+k*40),l,F(34 if k==0 else 26, k==0),(255,255,255,int(255*c)))
+        badge(im,d,tt)
         subtitle(d,tt)
         footer(d,['※物件概要は投稿文に記載しています。','　映像の一部と人物のアニメーションは、AIで作成したイメージです。'])
         return im
