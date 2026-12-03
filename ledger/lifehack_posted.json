@@ -343,6 +343,30 @@
    "end"
   ],
   "account": "金のなるき",
+  "metricool": "ok id=453348165（12:15予約。TikTok・YouTubeとも PENDING）"
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "1900",
+  "id": "kane_subsc_meisai",
+  "topic": "毎月なぜかお金が減っている→明細で使っていないサブスクを見つけて公式の方法で解約（月1,000円で年1万2千円）",
+  "source_url": "https://www.kokusen.go.jp/mimamori/mj_mailmag/mj-shinsen545.html",
+  "source_url2": "https://www.kokusen.go.jp/news/data/n-20211007_1.html",
+  "theme": "noir2",
+  "variant": {
+   "hook": 2,
+   "compare": 0,
+   "steps": 0,
+   "thumb": 0
+  },
+  "vis": [
+   "hook",
+   "myth",
+   "bars",
+   "checklist",
+   "end"
+  ],
+  "account": "金のなるき",
   "metricool": "予約前"
  }
 ]
