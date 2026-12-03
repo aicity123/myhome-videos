@@ -322,5 +322,23 @@
   "topic": "建売を見つけた方法ランキング（分譲戸建住宅の施工者・物件を探した方法・令和7年度住宅市場動向調査）",
   "source_url": "https://www.mlit.go.jp/report/press/content/002012180.pdf",
   "metricool": "ok（予約 id=451294839）"
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "1950",
+  "id": "rank_tateuri_fuman",
+  "type": "rank",
+  "topic": "建売を買った後の不満ランキング（建築・購入・入居した住宅に満足していないもの・分譲戸建・令和7年度住宅市場動向調査）",
+  "source_url": "https://www.mlit.go.jp/report/press/content/002012489.pdf",
+  "metricool": "ok（予約 id=452826686）"
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "2010",
+  "id": "rank_tateuri_shoene_setsubi",
+  "type": "rank",
+  "topic": "建売の省エネ設備ランキング（住み替え後の省エネ設備の設置率・分譲戸建・令和7年度住宅市場動向調査）",
+  "source_url": "https://www.mlit.go.jp/report/press/content/002012489.pdf",
+  "metricool": "未予約（これから予約）"
  }
 ]
