@@ -391,5 +391,28 @@
   ],
   "account": "金のなるき",
   "metricool": "ok id=454702709（7:30予約。TikTok・YouTubeとも PENDING）"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "1215",
+  "id": "kane_ribo_tesuryo",
+  "topic": "リボ払いの残高が減らない→利用明細で残高と手数料を確かめ、多めに返せるか確認（残高30万円・年15％の仮定で、月1万円なら手数料約7万8千円／月2万円なら約3万4千円）",
+  "source_url": "https://www.kokusen.go.jp/mimamori/mj_mailmag/mj-shinsen524.html",
+  "theme": "noir2",
+  "variant": {
+   "hook": 2,
+   "compare": 0,
+   "steps": 0,
+   "thumb": 0
+  },
+  "vis": [
+   "hook",
+   "myth",
+   "line",
+   "checklist",
+   "end"
+  ],
+  "account": "金のなるき",
+  "metricool": "予約前"
  }
 ]
