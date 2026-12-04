@@ -414,5 +414,28 @@
   ],
   "account": "金のなるき",
   "metricool": "ok id=454730474（12:15予約。TikTok・YouTubeとも PENDING）"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "1900",
+  "id": "kane_coolingoff_kikan",
+  "topic": "勢いで契約してしまった→契約書面を出して受け取った日から数え、期間内に記録を残して通知（訪問販売・電話勧誘販売8日間、連鎖販売取引20日間、通信販売は対象外）",
+  "source_url": "https://www.kokusen.go.jp/soudan_now/data/coolingoff.html",
+  "theme": "noir",
+  "variant": {
+   "hook": 2,
+   "compare": 0,
+   "steps": 0,
+   "thumb": 1
+  },
+  "vis": [
+   "hook",
+   "split",
+   "bars",
+   "checklist",
+   "end"
+  ],
+  "account": "金のなるき",
+  "metricool": "予約前"
  }
 ]
