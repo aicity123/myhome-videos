@@ -368,5 +368,28 @@
   ],
   "account": "金のなるき",
   "metricool": "ok id=453358840（19:00予約。TikTok・YouTubeとも PENDING）"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "0730",
+  "id": "kane_furusato_shinsei",
+  "topic": "ふるさと納税、寄附しただけで終わっていないか→ワンストップ特例の申請か確定申告をする（3万円寄附なら自己負担2,000円／忘れると3万円）",
+  "source_url": "https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/furusato/mechanism/about.html",
+  "theme": "noir",
+  "variant": {
+   "hook": 2,
+   "compare": 0,
+   "steps": 0,
+   "thumb": 2
+  },
+  "vis": [
+   "hook",
+   "story",
+   "bars",
+   "checklist",
+   "end"
+  ],
+  "account": "金のなるき",
+  "metricool": "予約前"
  }
 ]
