@@ -485,5 +485,29 @@
   ],
   "account": "金のなるき",
   "metricool": "ok id=455790332（12:15予約。TikTok・YouTubeとも PENDING）"
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "1900",
+  "id": "kane_kanpukin_atm",
+  "topic": "「お金が戻ります」と電話が来た→ATMへは行かず、家族や警察に相談し、ATMの利用限度額を下げておく（ATMに還付金を受け取る機能はない。認知件数は2020年1,804件→2023年4,184件、2023年の被害総額51億2,810万円）",
+  "source_url": "https://www.zenginkyo.or.jp/hanzai/5395/",
+  "theme": "noir2",
+  "variant": {
+   "hook": 2,
+   "compare": 0,
+   "steps": 0,
+   "thumb": 0
+  },
+  "vis": [
+   "hook",
+   "story",
+   "myth",
+   "line",
+   "checklist",
+   "end"
+  ],
+  "account": "金のなるき",
+  "metricool": "予約前"
  }
 ]
