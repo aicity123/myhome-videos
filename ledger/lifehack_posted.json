@@ -437,5 +437,29 @@
   ],
   "account": "金のなるき",
   "metricool": "ok id=454768999（19:00予約。TikTok・YouTubeとも PENDING）"
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "0730",
+  "id": "kane_iryouhi_ryoshusho",
+  "topic": "今年、病院代が多かった→年内に家族の領収書を集めて合計し、年明けに確定申告（医療費20万円・補てんなしなら控除10万円、所得税の軽減目安は税率5％で5,000円／10％で1万円／20％で2万円）",
+  "source_url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1120.htm",
+  "theme": "noir2",
+  "variant": {
+   "hook": 2,
+   "compare": 0,
+   "steps": 0,
+   "thumb": 1
+  },
+  "vis": [
+   "hook",
+   "story",
+   "bars",
+   "myth",
+   "checklist",
+   "end"
+  ],
+  "account": "金のなるき",
+  "metricool": "予約前"
  }
 ]
