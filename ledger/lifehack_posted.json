@@ -533,5 +533,29 @@
   ],
   "account": "金のなるき",
   "metricool": "ok id=456807022（7:30予約。TikTok・YouTubeとも PENDING）"
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "1215",
+  "id": "kane_yokin_hoken",
+  "topic": "預金を1つの銀行にまとめている→通帳で同じ金融機関の合計・預金の種類・外貨預金の有無を確かめる（利息のつく預金は1金融機関ごとに1人元本1,000万円と利息まで、決済用預金は全額保護、外貨預金は対象外。1,500万円の例）",
+  "source_url": "https://www.dic.go.jp/yokinsha/page_000016.html",
+  "theme": "noir2",
+  "variant": {
+   "hook": 2,
+   "compare": 0,
+   "steps": 0,
+   "thumb": 1
+  },
+  "vis": [
+   "hook",
+   "myth",
+   "bars",
+   "split",
+   "checklist",
+   "end"
+  ],
+  "account": "金のなるき",
+  "metricool": "pending"
  }
 ]
