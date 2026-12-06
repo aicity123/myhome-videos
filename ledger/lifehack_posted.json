@@ -557,5 +557,30 @@
   ],
   "account": "金のなるき",
   "metricool": "ok id=456825526（12:15予約。TikTok・YouTubeとも PENDING）"
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "1900",
+  "id": "kane_sumaho_plan",
+  "topic": "スマホ代が高い気がする→マイページでデータ通信量・通話明細・オプションを確かめ、合うプランを選び不要なオプションを外す（総務省調査：月5,000円以上の人31.2％・2,000円台15.3％＝2021年12月、新料金プランで安くなった人の平均は年間約2万3千円＝2022年2月）",
+  "source_url": "https://www.soumu.go.jp/menu_seisaku/ictseisaku/keitai_portal/norikae_1.html",
+  "source_url2": "https://www.soumu.go.jp/menu_seisaku/ictseisaku/keitai_portal/souron.html",
+  "theme": "noir",
+  "variant": {
+   "hook": 2,
+   "compare": 0,
+   "steps": 0,
+   "thumb": 1
+  },
+  "vis": [
+   "hook",
+   "zoom",
+   "bars",
+   "myth",
+   "checklist",
+   "end"
+  ],
+  "account": "金のなるき",
+  "metricool": "pending"
  }
 ]
