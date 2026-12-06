@@ -509,5 +509,29 @@
   ],
   "account": "金のなるき",
   "metricool": "ok id=455812888（19:00予約。TikTok・YouTubeとも PENDING。1回目は動画の取得が時間切れ、同じ入力の再試行で成功）"
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "0730",
+  "id": "kane_shobyo_teate",
+  "topic": "病気で休んだら収入が止まる不安→加入している健康保険と傷病手当金の条件・申請先を確かめる（連続3日の待期のあと4日目から、通算1年6か月。標準報酬月額の平均30万円なら1日約6,667円・30日で約20万円）",
+  "source_url": "https://www.kyoukaikenpo.or.jp/benefit/injury_and_sickness_allowance/index.html",
+  "theme": "noir",
+  "variant": {
+   "hook": 2,
+   "compare": 0,
+   "steps": 0,
+   "thumb": 0
+  },
+  "vis": [
+   "hook",
+   "story",
+   "timeline",
+   "bars",
+   "checklist",
+   "end"
+  ],
+  "account": "金のなるき",
+  "metricool": "pending"
  }
 ]
