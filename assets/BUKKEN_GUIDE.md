@@ -46,5 +46,5 @@
 ## 投稿
 - 8:00＝物件、12:00＝教育、19:00＝物件。教育動画は前後に物件がある日だけ（ledger/edu_slots.json に日付と ["1200"] を書く）
 - Metricool ブランド 8223411。Instagram REEL（isAiGenerated）、TikTok（isAigc・PUBLIC_TO_EVERYONE）。表紙は先頭0.1秒に焼き込み
-- 投稿文の注記：月々の試算条件、徒歩分数は図面の記載、地理院の出典、夜の様子と照明・人物はAI、空は差し替え・写真の上下はAIで補い・旗/看板はぼかし、音声の表記
+- 投稿文の注記：月々の試算条件、徒歩分数は図面の記載、地理院の出典、夜の様子と照明・人物はAI、写真の上下はAIで補い・旗/看板はぼかし（「空は差し替え」とは書かない。動画の注記にも投稿文にも入れない。2026-12-07 土屋さん指定）、音声の表記
 - ledger/bukken_posted.json に points・edu_hints・thumb_pose（直前2本と違うポーズ）・video・metricool を残す
