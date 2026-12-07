@@ -15,9 +15,36 @@ ph = Image.open(C['photo']).convert('RGB')
 s = W * C.get('zoom', 1.25) / ph.size[0]
 p = ph.resize((int(ph.size[0] * s), int(ph.size[1] * s)), Image.LANCZOS)
 cx = int((p.size[0] - W) * C.get('fx', 0.5)); p = p.crop((cx, 0, cx + W, p.size[1]))
-PY = C.get('py', 640); bg = Image.new('RGB', (W, H))
-bg.paste(p.crop((0, 0, W, 2)).resize((W, PY + 2)), (0, 0)); bg.paste(p, (0, PY))
-if PY + p.size[1] < H: bg.paste(p.crop((0, p.size[1] - 2, W, p.size[1])).resize((W, H - PY - p.size[1] + 2)), (0, PY + p.size[1] - 2))
+PY = C.get('py', 640)
+# 2026-12-07：上下ののばしを「1行を引きのばす」から「なめらかな空・地面の色」に変更（電線などが白い縦線になるのを防ぐ）
+import numpy as _np
+from PIL import ImageFilter as _IF
+pa = _np.asarray(p).astype(_np.float32)
+def _band(rows):      # 帯の平均色を横方向に大きくぼかした1行（細い線は消える）
+    r = rows.mean(0, keepdims=True)
+    r = _np.asarray(Image.fromarray(_np.clip(_np.repeat(r, 8, 0), 0, 255).astype(_np.uint8)).filter(_IF.GaussianBlur(60))).astype(_np.float32)[:1]
+    return r
+canvas = _np.zeros((H, W, 3), _np.float32)
+top = _band(pa[:min(40, pa.shape[0])])
+deep = _np.array([24, 72, 168], _np.float32)            # 上へいくほど深い青
+yy = _np.linspace(0, 1, PY)[:, None, None] if PY > 0 else _np.zeros((0, 1, 1))
+canvas[:PY] = deep * (1 - yy ** 0.8) + top * (yy ** 0.8)
+ph_ = pa.shape[0]; y1 = min(H, PY + ph_)
+canvas[PY:y1] = pa[:y1 - PY]
+if y1 < H:
+    bot = _band(pa[-40:]); canvas[y1:] = bot * 0.92
+# つなぎ目を上下80pxでなじませる
+F_ = 80
+for y0, src in ((PY, 'top'), (y1, 'bot')):
+    if 0 < y0 < H and (src == 'top' or y1 < H):
+        a = _np.linspace(0, 1, F_)[:, None, None]
+        if src == 'top':
+            ys = slice(PY, min(H, PY + F_)); n = ys.stop - ys.start
+            canvas[ys] = (deep * 0 + top) * (1 - a[:n]) + pa[:n] * a[:n]
+        else:
+            ys = slice(max(0, y1 - F_), y1); n = ys.stop - ys.start
+            canvas[ys] = pa[ph_ - n:] * (1 - a[:n]) + (bot * 0.92) * a[:n]
+bg = Image.fromarray(_np.clip(canvas, 0, 255).astype(_np.uint8))
 pe = Image.open(POSES + C['pose'] + '.png').convert('RGBA'); pe = pe.crop(pe.getchannel('A').getbbox())
 right = C.get('side', 'right') == 'right'
 PHt = C.get('person_h', 660)
