@@ -333,12 +333,12 @@
   "metricool": "ok（予約 id=452826686）"
  },
  {
-  "date": "2026-12-04",
-  "slot": "2010",
+  "date": "2026-12-08",
+  "slot": "1200",
   "id": "rank_tateuri_shoene_setsubi",
   "type": "rank",
   "topic": "建売の省エネ設備ランキング（住み替え後の省エネ設備の設置率・分譲戸建・令和7年度住宅市場動向調査）",
   "source_url": "https://www.mlit.go.jp/report/press/content/002012489.pdf",
-  "metricool": "ok（予約 id=452875398）"
+  "metricool": "ok（予約 id=457975657。12/4 20:10 の予約（id=452875398）が下書き（控え）になっていたものを、12/8 12:00・draft=false に変更。中身はそのまま。動画は v/20261204/2010_rank_tateuri_shoene_setsubi.mp4）"
  }
 ]
