@@ -632,5 +632,30 @@
   ],
   "account": "金のなるき",
   "metricool": "ok id=458395992（12:15予約。TikTok・YouTubeとも PENDING）"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "1900",
+  "id": "kane_jidouteate_shinsei",
+  "topic": "子育てのお金が足りるか心配→児童手当の申請期限（出生・転入の翌日から15日以内）と振り込み（偶数月）を確かめる（3歳未満 月1万5千円・3歳〜高校生年代 月1万円・第3子以降3万円。第1子・第2子で1人あたり目安234万円。申請が遅れた月分は原則受け取れない）",
+  "source_url": "https://www.cfa.go.jp/policies/kokoseido/jidouteate/annai",
+  "source_url2": "https://www.cfa.go.jp/policies/kokoseido/jidouteate/mottoouen",
+  "theme": "noir2",
+  "variant": {
+   "hook": 2,
+   "compare": 0,
+   "steps": 0,
+   "thumb": 2
+  },
+  "vis": [
+   "hook",
+   "timeline",
+   "line",
+   "myth",
+   "checklist",
+   "end"
+  ],
+  "account": "金のなるき",
+  "metricool": "ok id=458415687（19:00予約。TikTok・YouTubeとも PENDING）"
  }
 ]
