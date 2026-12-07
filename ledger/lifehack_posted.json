@@ -607,5 +607,30 @@
   ],
   "account": "金のなるき",
   "metricool": "ok id=458367775（7:30予約。TikTok・YouTubeとも PENDING）"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "1215",
+  "id": "kane_ideco_koujo",
+  "topic": "老後のお金がなんとなく不安→iDeCoの掛金は全額が所得控除になると知り、自分の上限と「60歳まで原則引き出せない」ことを確かめる（月1万円で年3万6千円＝所得税20％・住民税10％の場合。2026年12月から拠出限度額引き上げ）",
+  "source_url": "https://www.mhlw.go.jp/web_magazine/column/20261020.html",
+  "source_url2": "https://www.mhlw.go.jp/content/12500000/000987623.pdf",
+  "theme": "noir",
+  "variant": {
+   "hook": 2,
+   "compare": 0,
+   "steps": 0,
+   "thumb": 0
+  },
+  "vis": [
+   "hook",
+   "split",
+   "bars",
+   "myth",
+   "checklist",
+   "end"
+  ],
+  "account": "金のなるき",
+  "metricool": "ok id=458395992（12:15予約。TikTok・YouTubeとも PENDING）"
  }
 ]
