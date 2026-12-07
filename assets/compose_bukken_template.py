@@ -5,6 +5,7 @@
 #  ・配色は亀井野（12/1）の明るい緑 TEAL=(0,144,135)。字幕の箱は黒の半透明（冒頭だけ紺）
 #  ・上空から現地へ寄る場面（aer/gen_aer.py、国土地理院タイル）を必ず入れる
 #  ・止まっている時間を作らない（PAD を短く、間取りはゆっくり寄る）
+#  ・2026-12-07 追加（土屋さん指定）：場面1は Flow の「家の周りを歩く映像」(walk.mp4) を全面に、場面3は Flow の「上空へ上がる映像」(rise.mp4) → 地理院の空中写真へつなぐ
 import sys, math, subprocess, os, json
 import numpy as np, cv2, soundfile as sf
 sys.path.insert(0,'/home/claude/bukken6/wipe'); import wipe
@@ -143,8 +144,10 @@ class _Clip:
             ok,f=self.cap.read()
             if not ok: break
             self.i+=1; self.last=f
-        return Image.fromarray(cv2.cvtColor(self.last,cv2.COLOR_BGR2RGB))
-AER=_Clip(B+'aer.mp4'); YORU=_Clip(B+'yoru.mp4'); KAERU=_Clip(B+'kaeru.mp4')
+        f=self.last
+        if f.shape[1]!=W: f=cv2.resize(f,(W,H),interpolation=cv2.INTER_LANCZOS4)
+        return Image.fromarray(cv2.cvtColor(f,cv2.COLOR_BGR2RGB))
+AER=_Clip(B+'aer.mp4'); YORU=_Clip(B+'yoru.mp4'); KAERU=_Clip(B+'kaeru.mp4'); WALK=_Clip(B+'walk.mp4'); RISE=_Clip(B+'rise.mp4')
 def scene(s, tt, lt, dur):
     """lt: local time in scene, returns PIL RGB"""
     if s==0:
@@ -166,13 +169,9 @@ def scene(s, tt, lt, dur):
         footer(d,['※夜の様子と照明、人物のアニメーションはAIで作成したイメージです。','　空は差し替えています。他社の旗はぼかしています。実際とは異なります。'])
         return im
     if s==1:
-        im=photo_bg.copy(); z=1.0+0.05*(lt/dur)
-        pw=SR_-SL; ph=560
-        zh=int(photo.size[0]*ph/pw/z); zw=int(photo.size[0]/z); cx,cy=photo.size[0]//2,photo.size[1]//2
-        crop=photo.crop((cx-zw//2,cy-zh//2,cx+zw//2,cy+zh//2))
-        PY=ST+88; paste_fit(im,crop,(SL,PY,SL+pw,PY+ph)); d=ImageDraw.Draw(im,'RGBA')
-        pill(d,(SL+16,PY+16,SL+330,PY+70),(0,0,0,170)); text_c(d,(SL+173,PY+43),'実際の外観写真',F(28,False),WHITE)
-        a=ease(lt/0.3); y0=PY+ph+24+int((1-a)*30)
+        # 2026-12-07 土屋さん指定：家の周りを歩いているような映像（Flow で写真から生成）を全面に。価格の札は空の位置
+        im=WALK.get(min(189,int(lt*24))).copy(); d=ImageDraw.Draw(im,'RGBA')
+        a=ease(lt/0.3); y0=ST+120-int((1-a)*30)
         pill(d,(SL,y0,SRB,y0+250),(255,255,255,int(245*a)),r=32)
         pill(d,(SL+24,y0+22,SL+240,y0+78),RED+(int(255*a),)); text_c(d,(SL+132,y0+49),'耐震等級3',F(26),(255,255,255,int(255*a)))
         d.text((SL+260,y0+20),'新築一戸建て・全3棟の2号棟',font=F(30,False),fill=INK+(int(255*a),))
@@ -184,7 +183,7 @@ def scene(s, tt, lt, dur):
             pill(d,(SRB-300,y0+96,SRB-20,y0+232),TEAL+(int(255*b),),r=28)
             text_c(d,(SRB-160,y0+128),'月々',F(34),(255,255,255,int(255*b))); text_c(d,(SRB-160,y0+188),'10万円台',F(60),(255,255,255,int(255*b)))
         badge(im,d,tt); subtitle(d,tt)
-        footer(d,['※月々の支払いは、3,780万円を金利1％・35年・頭金なし・ボーナス払いなしで','　借りた場合の試算（月106,800円）です。金利や審査の結果により変わります。'])
+        footer(d,['※月々の支払いは、3,780万円を金利1％・35年・頭金なし・ボーナス払いなしで','　借りた場合の試算（月106,800円）です。金利や審査の結果により変わります。','※外観の映像は、写真をもとにAIで動きをつけたイメージです。'])
         return im
     if s==2:
         im=Image.new('RGB',(W,H),CREAM); d=ImageDraw.Draw(im,'RGBA')
@@ -214,9 +213,15 @@ def scene(s, tt, lt, dur):
         return im
     if s==3:
         # 2026-12-07：上空から現地へ寄る場面を復活（国土地理院の空中写真）。ピンは aer.mp4 に描き込み済み
-        im=AER.get(int(lt*FPS)); d=ImageDraw.Draw(im,'RGBA')
+        # 2026-12-07 土屋さん指定：家の前から上空へ上がる映像（Flow）→ 実際の空中写真へつなぐ
+        RT=1.9
+        at=max(0.0,lt-(RT-0.5)); im=AER.get(int(at*FPS))
+        if lt<RT:
+            r=RISE.get(min(84,int(lt*1.85*24))); k=ease((lt-(RT-0.45))/0.45) if lt>RT-0.45 else 0.0
+            im=Image.blend(r,im,k) if k>0 else r.copy()
+        d=ImageDraw.Draw(im,'RGBA')
         badge(im,d,tt); subtitle(d,tt)
-        footer(d,['出典：国土地理院（空中写真を加工して作成）　※現地の位置は販売図面の案内図から割り出したものです。徒歩分数は販売図面の記載によります。'])
+        footer(d,['出典：国土地理院（空中写真を加工して作成）　※冒頭の上昇する映像はAIで作成したイメージです。現地の位置は販売図面の案内図から割り出したものです。徒歩分数は販売図面の記載によります。'])
         return im
     if s==4:
         ct=min(lt*0.75,7.9); im=KAERU.get(min(191,int(ct*24))).copy(); d=ImageDraw.Draw(im,'RGBA')

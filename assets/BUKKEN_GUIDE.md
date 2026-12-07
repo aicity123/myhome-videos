@@ -28,6 +28,15 @@
 - Flow を開くには土屋さんのパソコンのブラウザ（Claude in Chrome か内蔵ブラウザ）が必要。届かないとき・Flow で作れないときは、Creative Claw などに勝手に切り替えず、先に土屋さんに伝えて指示を待つ
 - ぼかしの帯で上下を埋める作り方・プログラムで窓に四角い光を置く夜景は使わない
 
+## 歩く映像・上空へ上がる映像（2026-12-07 追加・土屋さん指定。毎回入れる）
+- Flow（flow.google.com、内蔵ブラウザ）で、縦長の昼の外観（day.jpg 1080x1920）を開始フレームにして動画を2本作る。設定：動画・フレーム・9:16・Veo 3.1 Lite・x1（1本10クレジット。無料枠は1日50）
+  - walk.mp4：「Smooth handheld walking shot at eye level: the camera slowly walks along the street around this house … The house, its windows and colors, the neighboring houses and the road stay exactly the same. No people, no text, no new objects.」
+  - rise.mp4：「Smooth aerial drone shot: starting at street level in front of this house, the camera slowly rises straight up high into the sky while tilting down …」
+- 画像の入れ方：GitHub（tmp_p2v/）に置き、ページ内で fetch→File にして、input[type=file] の click を横取りして渡す（「メディアをアップロード」を押す）
+- 動画の取り出し方：編集画面で再生し video の src（flow-content.google の署名つきURL）を Creative Claw の upload_asset（無料）に渡し、cdn.creativeclaw.co から curl で落とす
+- 使い方：場面1（価格）は walk.mp4 を全面に（価格の札は空の位置）。場面3は rise.mp4 の前半（建物が実物のまま見える約3.5秒まで）を1.9秒で流し、地理院の空中写真へつなぐ（上昇の後半は周辺が作り物になるので使わない）
+- 注記：場面1「外観の映像は、写真をもとにAIで動きをつけたイメージ」、場面3「冒頭の上昇する映像はAIで作成したイメージ」、投稿文にも同じ趣旨
+
 ## 現地の位置
 - 住所検索が使えないときは、販売図面の案内図を地理院の地図に重ね（目印3点以上）、区画の形（道路の幅・向き）と照らして決める
 - 注記と投稿文に「現地の位置は販売図面の案内図から割り出したもの」と書く
