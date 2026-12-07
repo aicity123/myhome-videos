@@ -6,6 +6,7 @@
 #  ・上空から現地へ寄る場面（aer/gen_aer.py、国土地理院タイル）を必ず入れる
 #  ・止まっている時間を作らない（PAD を短く、間取りはゆっくり寄る）
 #  ・2026-12-07 追加（土屋さん指定）：場面1は Flow の「家の周りを歩く映像」(walk.mp4) を全面に、場面3は Flow の「上空へ上がる映像」(rise.mp4) → 地理院の空中写真へつなぐ
+#  ・2026-12-07 追加（土屋さん指定）：全文字幕はやめ、ポイントの文言だけをワイプの横の吹き出し（BUB）で出す
 import sys, math, subprocess, os, json
 import numpy as np, cv2, soundfile as sf
 sys.path.insert(0,'/home/claude/bukken6/wipe'); import wipe
@@ -92,19 +93,21 @@ def badge(im, d, tt):
     pill(d,(SL+222,ST+10,SL+432,ST+58),(0,0,0,150))
     text_c(d,(SL+327,ST+33),'12月7日時点',F(26,False),WHITE)
 
+# 2026-12-07 土屋さん指定：ナレーション全文の字幕はやめ、ポイントの文言だけをワイプの横に吹き出しで出す（物件を隠さない）
+BUB = [None,'車2〜3台OK','月々10万円台','家賃と比べてみて','4LDK・土地42坪','LDK 約17.75帖','平塚駅 バス11分＋徒歩4分','市民病院 徒歩約6分','耐震等級3','庭付き・駐車2台以上も紹介中','フォローで見逃さない',None,None]
 def subtitle(d, tt):
     for i,st in enumerate(starts):
-        if st-0.02 <= tt < st+durs[i]+0.10:
-            a = ease((tt-st)/0.12)
-            y = SUB_Y + int((1-a)*14)
-            lines = SUB[i].split('\n'); fs=52
-            while fs>36 and max(d.textlength(l,font=F(fs)) for l in lines) > (SRB-SL-120): fs-=2
-            f = F(fs); lh=int(fs*1.38)
-            wmax = max(d.textlength(l,font=f) for l in lines); hh = lh*len(lines)
-            cx=(SL+SRB)/2
-            pill(d,(cx-wmax/2-30, y-hh/2-14, cx+wmax/2+30, y+hh/2+14),(NAVY+(int(205*a),)) if i<=1 else (0,0,0,int(175*a)),r=22)
-            for k,l in enumerate(lines):
-                text_c(d,(cx, y-hh/2+lh/2+k*lh),l,f,(255,255,255,int(255*a)))
+        if st-0.02 <= tt < st+durs[i]+0.25 and BUB[i]:
+            a = ease((tt-st)/0.16); txt=BUB[i]
+            fs=40
+            while fs>26 and d.textlength(txt,font=F(fs)) > 560: fs-=2
+            f=F(fs); tw=d.textlength(txt,font=f); hh=fs+40
+            xr=744; cy=372; sc=0.85+0.15*a; w=(tw+56)*sc; h=hh*sc
+            x0=xr-w; al=int(255*a)
+            d.polygon([(xr-6,cy-14),(xr+26,cy+2),(xr-6,cy+16)],fill=(255,255,255,al),outline=NAVY+(al,))
+            pill(d,(x0,cy-h/2,xr,cy+h/2),(255,255,255,al),r=int(h/2),outline=NAVY+(al,),width=4)
+            d.polygon([(xr-8,cy-10),(xr+18,cy+2),(xr-8,cy+12)],fill=(255,255,255,al))
+            text_c(d,(x0+w/2,cy-2),txt,F(int(fs*sc)),NAVY+(al,))
             break
 
 def footer(d, lines):
@@ -171,7 +174,7 @@ def scene(s, tt, lt, dur):
     if s==1:
         # 2026-12-07 土屋さん指定：家の周りを歩いているような映像（Flow で写真から生成）を全面に。価格の札は空の位置
         im=WALK.get(min(189,int(lt*24))).copy(); d=ImageDraw.Draw(im,'RGBA')
-        a=ease(lt/0.3); y0=ST+120-int((1-a)*30)
+        a=ease(lt/0.3); y0=ST+200-int((1-a)*30)
         pill(d,(SL,y0,SRB,y0+250),(255,255,255,int(245*a)),r=32)
         pill(d,(SL+24,y0+22,SL+240,y0+78),RED+(int(255*a),)); text_c(d,(SL+132,y0+49),'耐震等級3',F(26),(255,255,255,int(255*a)))
         d.text((SL+260,y0+20),'新築一戸建て・全3棟の2号棟',font=F(30,False),fill=INK+(int(255*a),))
@@ -189,9 +192,9 @@ def scene(s, tt, lt, dur):
         im=Image.new('RGB',(W,H),CREAM); d=ImageDraw.Draw(im,'RGBA')
         d.rectangle([0,0,W,236],fill=TEAL)
         a=ease(lt/0.3)
-        MY0=ST+150; mw0=SRB-SL-12; zk=1.0+0.07*ease(lt/max(1,dur)); mw=int(mw0*zk); mh=int(mw*madori.size[1]/madori.size[0])
+        MY0=ST+251; mw0=SRB-SL-12; zk=1.0+0.07*ease(lt/max(1,dur)); mw=int(mw0*zk); mh=int(mw*madori.size[1]/madori.size[0])
         mx0=SL+6-(mw-mw0)//2; paste_fit(im,madori,(mx0,MY0,mx0+mw,MY0+mh),radius=24,border=6); mh=int(mw0*madori.size[1]/madori.size[0]); d=ImageDraw.Draw(im,'RGBA')
-        pill(d,(SL,ST+84,SL+600,ST+140),INK); text_c(d,(SL+300,ST+112),'4LDK・LDK約17.75帖',F(32),WHITE)
+        pill(d,(SL,ST+185,SL+600,ST+241),INK); text_c(d,(SL+300,ST+213),'4LDK・LDK約17.75帖',F(32),WHITE)
         y=MY0+mh+24
         ap=ease((lt-0.1)/0.25)
         pill(d,(SL,y,SRB,y+72),(255,255,255,int(255*ap)),r=18,outline=TEAL+(int(255*ap),),width=3)
