@@ -582,5 +582,30 @@
   ],
   "account": "金のなるき",
   "metricool": "ok id=456864125（19:00予約。TikTok・YouTubeとも PENDING）"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "0730",
+  "id": "kane_nencho_seimeihoken",
+  "topic": "年末調整、これで合ってる？→保険会社から届く控除証明書を探し、保険料控除申告書に書いて勤め先へ出す（新契約は年8万円超で控除4万円、令和8・9年分は23歳未満の扶養親族がいれば一般の生命保険料の上限6万円。控除4万円×所得税率10％＝4,000円）",
+  "source_url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1140.htm",
+  "source_url2": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2260.htm",
+  "theme": "noir2",
+  "variant": {
+   "hook": 2,
+   "compare": 0,
+   "steps": 0,
+   "thumb": 2
+  },
+  "vis": [
+   "hook",
+   "story",
+   "line",
+   "split",
+   "checklist",
+   "end"
+  ],
+  "account": "金のなるき",
+  "metricool": "ok id=458367775（7:30予約。TikTok・YouTubeとも PENDING）"
  }
 ]
