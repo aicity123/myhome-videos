@@ -34,12 +34,15 @@ l1s, l2s = fit(C['l1'], 860, 104), fit(C['l2'], 960, 140)
 badge = ''
 if C.get('badge'):
     badge = f'''<div class="badge"><div class="b1">{C['badge'][0]}</div><div class="b2">{C['badge'][1]}</div><div class="tail"></div></div>'''
+def mon_html(m):   # 2026-12-07 土屋さん指定：月々は価格の横に、見やすい色で
+    if not m: return ''
+    a,b=(m[:2],m[2:]) if m.startswith('月々') else ('',m)
+    return f'<div class="mon"><div class="m1">{a}</div><div class="m2">{b}</div></div>'
 price = ''
 if C.get('price'):
     side = 'left:40px' if right else 'right:40px'
     price = f'''<div class="area" style="{side}">{C.get('area','')}</div>
-<div class="price" style="{side}"><span class="pn">{C['price']}</span><span class="pu">万円</span></div>
-<div class="mon" style="{side}">{C.get('monthly','')}</div>'''
+<div class="prow" style="{side}"><div class="price"><span class="pn">{C['price']}</span><span class="pu">万円</span></div>{mon_html(C.get('monthly',''))}</div>'''
 pl = f"right:{-30}px" if right else f"left:{-30}px"
 flip = '' if right or not C.get('mirror') else 'transform:scaleX(-1);'
 html = f'''<!doctype html><html><head><meta charset="utf-8"><style>
@@ -56,10 +59,12 @@ body{{width:{W}px;height:{H}px;overflow:hidden;position:relative;font-family:Del
 .b1{{font-size:50px;color:#1a2446;margin-top:14px;line-height:1}}.b2{{font-size:52px;color:#d6142a;line-height:1.15}}
 .tail{{position:absolute;left:30px;bottom:-34px;width:0;height:0;border-left:16px solid transparent;border-right:24px solid transparent;border-top:34px solid #1a2446}}
 .person{{position:absolute;bottom:{H-1650}px;{pl};height:{PHt}px;{flip}filter:drop-shadow(0 0 0 #fff) drop-shadow(6px 0 0 #fff) drop-shadow(-6px 0 0 #fff) drop-shadow(0 6px 0 #fff) drop-shadow(0 -6px 0 #fff) drop-shadow(0 14px 18px rgba(0,0,0,.45))}}
-.area{{position:absolute;top:1366px;background:rgba(26,36,70,.92);color:#fff;font:900 44px 'Noto Sans CJK JP';padding:6px 26px 10px;border-radius:40px}}
-.price{{position:absolute;top:1450px;padding:4px 26px 12px;border-radius:26px;border:6px solid #fff;background:linear-gradient(180deg,#ff5a46,#c8001e);box-shadow:0 10px 16px rgba(0,0,0,.35);color:#fff}}
+.area{{position:absolute;top:1366px;background:#fff;color:#1a2446;border:5px solid #1a2446;font:900 46px 'Noto Sans CJK JP';padding:4px 28px 8px;border-radius:40px;box-shadow:0 6px 12px rgba(0,0,0,.35)}}
+.prow{{position:absolute;top:1450px;display:flex;align-items:stretch;gap:14px}}
+.price{{position:relative;padding:4px 26px 12px;border-radius:26px;border:6px solid #fff;background:linear-gradient(180deg,#ff5a46,#c8001e);box-shadow:0 10px 16px rgba(0,0,0,.35);color:#fff}}
 .pn{{font-size:92px;line-height:1}}.pu{{font-size:44px;margin-left:4px}}
-.mon{{position:absolute;top:1584px;font:900 40px 'Noto Sans CJK JP';color:#fff;text-shadow:0 0 6px #1a2446,0 0 6px #1a2446,0 3px 4px #000}}
+.mon{{background:#ffe24a;border:6px solid #fff;border-radius:22px;padding:6px 18px;text-align:center;box-shadow:0 10px 16px rgba(0,0,0,.35);color:#1a2446;display:flex;flex-direction:column;justify-content:center;font-family:'Noto Sans CJK JP';font-weight:900}}
+.m1{{font-size:30px;line-height:1.1}}.m2{{font-size:46px;line-height:1.1;white-space:nowrap}}
 </style></head><body>
 <div class="bg"></div><div class="veil"></div>
 {sign_html(C['l1'], l1s, 455, 'sub')}
