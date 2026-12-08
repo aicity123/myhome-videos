@@ -47,5 +47,32 @@
   "duration": 73.3,
   "metricool": "ok（id=459407312。23:48 公開。TikTok・YouTube・Instagram とも公開を確認）",
   "images": "plain"
+ },
+ {
+  "date": "2026-12-09",
+  "time": "08:45",
+  "id": "news_1209_0817_rikuji",
+  "topic": "陸自隊員が私的訓練後に死亡（長野・松本）県警が捜査",
+  "keywords": [
+   "陸上自衛隊",
+   "私的訓練",
+   "3等陸尉",
+   "松本市",
+   "長野県警"
+  ],
+  "title": [
+   "陸自隊員「私的訓練」後に死亡",
+   "県警は傷害致死容疑も視野"
+  ],
+  "sources": [
+   "読売新聞 12/8",
+   "時事通信 12/8",
+   "共同通信 12/8",
+   "NHK 12/9"
+  ],
+  "video": "news/20261209/0817_news_1209_0817_rikuji.mp4",
+  "duration": 73.5,
+  "metricool": "ok（id=460094084。08:45 予約。TikTok・YouTube・Instagram とも受付 PENDING）",
+  "images": "plain"
  }
 ]
