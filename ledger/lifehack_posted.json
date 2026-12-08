@@ -705,5 +705,29 @@
   ],
   "account": "金のなるき",
   "metricool": "ok id=459894993（12:15予約。TikTok・YouTubeとも PENDING）"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "1900",
+  "id": "kane_nenkin_teikibin",
+  "topic": "年金、自分はいくらもらえるのか不安→毎年誕生月に届くねんきん定期便（手元になければねんきんネット）で加入期間・見込額・納付状況を確かめ、もれや誤りは年金事務所へ（50歳未満はこれまでの加入実績に応じた額、50歳以上は老齢年金の見込額。繰下げは1か月0.7％増、65歳＝100として70歳142・75歳184）",
+  "source_url": "https://www.nenkin.go.jp/service/nenkinkiroku/torikumi/teikibin/20150331-05.html",
+  "theme": "noir",
+  "variant": {
+   "hook": 2,
+   "compare": 0,
+   "steps": 0,
+   "thumb": 0
+  },
+  "vis": [
+   "hook",
+   "zoom",
+   "split",
+   "line",
+   "checklist",
+   "end"
+  ],
+  "account": "金のなるき",
+  "metricool": "ok id=459925451（19:00予約。TikTok・YouTubeとも PENDING）"
  }
 ]
