@@ -657,5 +657,29 @@
   ],
   "account": "金のなるき",
   "metricool": "ok id=458415687（19:00予約。TikTok・YouTubeとも PENDING）"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "0730",
+  "id": "kane_taishoku_shinkokusho",
+  "topic": "退職金、税金でいくら引かれるのか→自分の勤続年数から退職所得控除を出し、「退職所得の受給に関する申告書」を退職前に勤め先へ出す（控除は勤続20年以下40万円×年数、20年超は800万円＋70万円×超えた年数。勤続30年で1,500万円。出さないと退職金の20.42％が源泉徴収され確定申告で精算。令和8年4月1日現在法令等）",
+  "source_url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1420.htm",
+  "theme": "noir",
+  "variant": {
+   "hook": 2,
+   "compare": 0,
+   "steps": 0,
+   "thumb": 1
+  },
+  "vis": [
+   "hook",
+   "myth",
+   "line",
+   "split",
+   "checklist",
+   "end"
+  ],
+  "account": "金のなるき",
+  "metricool": "ok id=459874728（7:30予約。TikTok・YouTubeとも PENDING）"
  }
 ]
