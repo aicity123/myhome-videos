@@ -23,5 +23,29 @@
   "duration": 65.4,
   "metricool": "ok（id=459325774。22:48 予約。土屋さんの依頼で手動投稿）",
   "images": "Flow"
+ },
+ {
+  "date": "2026-12-08",
+  "time": "23:38",
+  "id": "news_1208_2319_fuyohoken",
+  "topic": "扶養家族の人数に応じた医療保険料の増額を厚労省が検討",
+  "keywords": [
+   "扶養家族",
+   "医療保険料",
+   "健康保険",
+   "厚生労働省"
+  ],
+  "title": [
+   "扶養家族の数で保険料増を検討",
+   "実施は健保ごとに判断の案"
+  ],
+  "sources": [
+   "共同通信 12/8",
+   "時事通信 12/3"
+  ],
+  "video": "news/20261208/2319_news_1208_2319_fuyohoken.mp4",
+  "duration": 73.3,
+  "metricool": "ok（id=459407312。23:48 予約。TikTok・YouTube・Instagram とも受付済み）",
+  "images": "plain"
  }
 ]
