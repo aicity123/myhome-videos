@@ -74,5 +74,33 @@
   "duration": 73.5,
   "metricool": "ok（id=460094084。08:45 公開。TikTok・YouTube・Instagram とも公開を確認）",
   "images": "plain"
+ },
+ {
+  "date": "2026-12-09",
+  "time": "09:38",
+  "id": "news_1209_0915_yawata",
+  "topic": "産休取得の京都・八幡市長 期末手当の満額受け取りに賛否",
+  "keywords": [
+   "八幡市長",
+   "産休",
+   "ボーナス満額",
+   "期末手当",
+   "川田翔子"
+  ],
+  "title": [
+   "産休市長 ボーナス満額に賛否",
+   "「なぜ満額」「前例作らない」"
+  ],
+  "sources": [
+   "朝日新聞 2026-12-09",
+   "J-CASTニュース 2026-12-02",
+   "女性自身 2026-11-27",
+   "NHK 2026-12-07",
+   "京都新聞 2026-12-03"
+  ],
+  "video": "news/20261209/0915_news_1209_0915_yawata.mp4",
+  "duration": 71.8,
+  "metricool": "ok（id=460137149。09:38 予約。TikTok・YouTube・Instagram）",
+  "images": "plain"
  }
 ]
