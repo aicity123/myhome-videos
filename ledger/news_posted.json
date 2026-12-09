@@ -102,5 +102,33 @@
   "duration": 71.8,
   "metricool": "ok（id=460137149。09:38 公開。TikTok・YouTube・Instagram とも公開を確認）",
   "images": "plain"
+ },
+ {
+  "date": "2026-12-09",
+  "time": "12:49",
+  "id": "news_1209_1215_hiroshima",
+  "topic": "広島市安佐南区の歯科医院で発砲とみられる事件 男性2人死亡",
+  "keywords": [
+   "広島市",
+   "安佐南区",
+   "歯科医院",
+   "発砲",
+   "殺人事件"
+  ],
+  "title": [
+   "広島の歯科医院で発砲か",
+   "男性2人死亡 殺人事件で捜査"
+  ],
+  "sources": [
+   "テレビ新広島 12/9",
+   "広島テレビ 12/9",
+   "テレビ朝日系ANN 12/9",
+   "共同通信 12/9",
+   "NHK 12/9"
+  ],
+  "video": "news/20261209/1215_news_1209_1215_hiroshima.mp4",
+  "duration": 67.0,
+  "metricool": "ok（id=460282241。13:00 予約。TikTok・YouTube・Instagram）",
+  "images": "plain"
  }
 ]
