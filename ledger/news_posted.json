@@ -184,5 +184,35 @@
   "duration": 63.5,
   "metricool": "ok（id=460849988。22:41 予約。TikTok・YouTube・Instagram）",
   "images": "plain"
+ },
+ {
+  "date": "2026-12-10",
+  "time": "08:01",
+  "id": "news_1210_0730_hikaku",
+  "topic": "非核三原則 緊急時の核持ち込みの例外を安保3文書に明記する方向で政府が調整",
+  "keywords": [
+   "非核三原則",
+   "核持ち込み",
+   "安保3文書",
+   "国家安全保障戦略",
+   "被爆者団体"
+  ],
+  "title": [
+   "緊急時の核持ち込み容認へ調整",
+   "被爆者団体は見直しに抗議"
+  ],
+  "sources": [
+   "共同通信 2026-12-09（Web東奥 https://www.toonippo.co.jp/articles/-/2421090 ／デイリースポーツ https://daily.co.jp/society/main/2026/12/09/0021120440.shtml）",
+   "NHK 2026-12-10 https://news.web.nhk/newsweb/na/nd-20261209de89321",
+   "NHK 2026-12-09（広島の座り込み）https://news.web.nhk/newsweb/na/nd-20261209de88713",
+   "産経新聞 2026-11-25（有識者会議の提言案）",
+   "衆議院 外務委員会会議録 2010-03-17（岡田外相答弁）",
+   "外務省（1967-12-11 佐藤総理答弁）https://www.mofa.go.jp/policy/un/disarmament/nnp/",
+   "岡田氏の明記反対：朝日新聞・東京新聞（11/22）・時事通信（見出しで確認）"
+  ],
+  "video": "news/20261210/0752_news_1210_0730_hikaku.mp4",
+  "duration": 81.5,
+  "metricool": "ok（id=461609068。08:01 予約。TikTok・YouTube・Instagram）",
+  "images": "Flow（3枚。残り3枚は受け渡しに届かずカードで代替）"
  }
 ]
