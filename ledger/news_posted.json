@@ -157,5 +157,32 @@
   "duration": 80.5,
   "metricool": "ok（id=460315650。13:56 予約。TikTok・YouTube・Instagram）",
   "images": "plain"
+ },
+ {
+  "date": "2026-12-09",
+  "time": "22:41",
+  "id": "news_1209_2215_kitamura",
+  "topic": "俳優・北村総一朗さん死去（91歳）所属事務所が12/9発表",
+  "keywords": [
+   "北村総一朗",
+   "踊る大捜査線",
+   "神田署長",
+   "スリーアミーゴス",
+   "訃報"
+  ],
+  "title": [
+   "俳優 北村総一朗さん死去 91歳",
+   "「踊る大捜査線」の署長役"
+  ],
+  "sources": [
+   "NHK 12/9",
+   "スポニチアネックス 12/9",
+   "FNNプライムオンライン 12/9",
+   "映画ナタリー（出演作）"
+  ],
+  "video": "news/20261209/2215_news_1209_2215_kitamura.mp4",
+  "duration": 63.5,
+  "metricool": "ok（id=460849988。22:41 予約。TikTok・YouTube・Instagram）",
+  "images": "plain"
  }
 ]
