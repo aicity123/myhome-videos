@@ -130,5 +130,32 @@
   "duration": 67.0,
   "metricool": "ok（id=460282241。13:00 予約。TikTok・YouTube・Instagram）",
   "images": "plain"
+ },
+ {
+  "date": "2026-12-09",
+  "time": "13:46",
+  "id": "news_1209_1315_namja",
+  "topic": "ナンジャタウン（池袋）休園延長 原因はアスベスト含有建材の除去と運営会社が公表",
+  "keywords": [
+   "ナンジャタウン",
+   "アスベスト",
+   "休園",
+   "バンダイナムコエクスペリエンス",
+   "池袋"
+  ],
+  "title": [
+   "ナンジャタウン休園を延長",
+   "原因はアスベスト建材の除去"
+  ],
+  "sources": [
+   "オリコンニュース 12/9",
+   "GAME Watch 12/9",
+   "おたくま経済新聞 12/9",
+   "バンダイナムコエクスペリエンス公式発表 12/9"
+  ],
+  "video": "news/20261209/1315_news_1209_1315_namja.mp4",
+  "duration": 80.5,
+  "metricool": "ok（id=460315650。13:56 予約。TikTok・YouTube・Instagram）",
+  "images": "plain"
  }
 ]
