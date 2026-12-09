@@ -1,0 +1,733 @@
+[
+ {
+  "date": "2026-11-25",
+  "slot": "1900",
+  "id": "zukai_banana",
+  "topic": "冷蔵庫のバナナはなぜ黒くなる？（保存方法）",
+  "source_url": "https://weathernews.jp/news/202508/060086/",
+  "metricool": "ok id=441332852"
+ },
+ {
+  "date": null,
+  "slot": null,
+  "id": "zukai_gohan",
+  "topic": "余ったご飯は冷蔵より冷凍（でんぷんの老化）",
+  "source_url": "https://panasonic.jp/life/food/110133.html",
+  "metricool": "未投稿（試験で作成済みの予備。この題材は新しく作らない）"
+ },
+ {
+  "date": "2026-11-27",
+  "slot": "1215",
+  "id": "zukai_renji_tamago",
+  "topic": "電子レンジで卵が破裂するのはなぜ？（事故を防ぐ3つのポイント）",
+  "source_url": "https://www.kokusen.go.jp/news/data/n-20260325_1.html",
+  "theme": "berry",
+  "variant": {
+   "hook": 1,
+   "compare": 0,
+   "steps": 1,
+   "thumb": 2
+  },
+  "metricool": "ok id=443877861（TikTok公開済み。YouTubeは公開済みだが警告: Could not upload video thumbnail）"
+ },
+ {
+  "date": "2026-11-27",
+  "slot": "1900",
+  "id": "zukai_heyaboshi",
+  "topic": "部屋干しのにおいはなぜ出る？（早く乾かす3つのコツ）",
+  "source_url": "https://panasonic.jp/life/air/170068.html",
+  "theme": "fresh",
+  "variant": {
+   "hook": 1,
+   "compare": 1,
+   "steps": 1,
+   "thumb": 1
+  },
+  "metricool": "ok id=443889070"
+ },
+ {
+  "date": "2026-11-28",
+  "slot": "0730",
+  "id": "zukai_satsumaimo",
+  "topic": "さつまいもは冷蔵庫に入れると傷みやすい？（低温障害と長持ちさせる3つの手順）",
+  "source_url": "https://www.zwilling.com/jp/magazine/cook-and-create/howtokeep_sweetpotato.html",
+  "theme": "sun",
+  "variant": {
+   "hook": 1,
+   "compare": 1,
+   "steps": 1,
+   "thumb": 2
+  },
+  "metricool": "ok id=444919689（7:30にTikTok・YouTubeとも公開済み。YouTubeは警告: Could not upload video thumbnail）"
+ },
+ {
+  "date": "2026-11-28",
+  "slot": "1215",
+  "id": "zukai_tamanegi",
+  "topic": "玉ねぎを切ると涙が出るのはなぜ？（涙を出にくくする3つのコツ）",
+  "source_url": "https://tokubai.co.jp/news/articles/3839",
+  "source_url2": "https://housefoods-group.com/newsrelease/pdf/namida.pdf",
+  "theme": "berry",
+  "variant": {
+   "hook": 0,
+   "compare": 1,
+   "steps": 0,
+   "thumb": 0
+  },
+  "metricool": "ok id=444930849"
+ },
+ {
+  "date": "2026-11-28",
+  "slot": "1900",
+  "id": "zukai_ketsuro",
+  "topic": "窓の結露はなぜできる？（結露を減らす3つの工夫）",
+  "source_url": "https://panasonic.jp/joshitsu/contents/condensation.html",
+  "theme": "leaf",
+  "variant": {
+   "hook": 0,
+   "compare": 0,
+   "steps": 0,
+   "thumb": 2
+  },
+  "metricool": "ok id=444940331"
+ },
+ {
+  "date": "2026-11-29",
+  "slot": "1900",
+  "id": "zukai_sentakuso",
+  "topic": "洗濯機の黒いカスの正体は？（黒カビを防ぐ3つの習慣）",
+  "source_url": "https://panasonic.jp/life/housework/100008.html",
+  "source_url2": "https://panasonic.jp/wash/special/mold.html",
+  "theme": "fresh",
+  "variant": {
+   "hook": 1,
+   "compare": 1,
+   "steps": 1,
+   "thumb": 0
+  },
+  "metricool": "ok id=446164565（19:00予約。TikTok・YouTubeとも PENDING）"
+ },
+ {
+  "date": "2026-11-30",
+  "slot": "0730",
+  "id": "zukai_tomato",
+  "topic": "トマトは冷蔵庫のどこに入れる？（チルド室ではなく野菜室・長持ちさせる3つの手順）",
+  "source_url": "https://www.kagome.co.jp/vegeday/store/202106/11252/",
+  "theme": "warm",
+  "variant": {
+   "hook": 0,
+   "compare": 0,
+   "steps": 0,
+   "thumb": 0
+  },
+  "metricool": "ok id=446854720（7:30にTikTok・YouTubeとも公開済み）"
+ },
+ {
+  "date": "2026-11-30",
+  "slot": "1215",
+  "id": "zukai_reizoko_tsumekata",
+  "topic": "冷蔵室は詰めない・冷凍室は詰める、はなぜ？（電気のむだを減らす3つ）",
+  "source_url": "https://panasonic.jp/life/food/110127.html",
+  "source_url2": "https://www.jema-net.or.jp/living/reizouko/knowledge4.html",
+  "theme": "berry",
+  "variant": {
+   "hook": 1,
+   "compare": 0,
+   "steps": 1,
+   "thumb": 1
+  },
+  "metricool": "ok id=446869760（12:15予約。TikTok・YouTubeとも PENDING）"
+ },
+ {
+  "date": "2026-11-30",
+  "slot": "1900",
+  "id": "zukai_kashitsuki",
+  "topic": "加湿器の白い汚れの正体は？（クエン酸で落とす3つの手順）",
+  "source_url": "https://panasonic.jp/life/air/170089.html",
+  "theme": "leaf",
+  "variant": {
+   "hook": 0,
+   "compare": 0,
+   "steps": 0,
+   "thumb": 2
+  },
+  "metricool": "ok id=446912233（19:00予約。TikTok・YouTubeとも PENDING）"
+ },
+ {
+  "date": "2026-12-01",
+  "slot": "0730",
+  "id": "zukai_jagaimo",
+  "topic": "じゃがいもは冷蔵庫に入れる？（暗く涼しい場所・長持ちさせる3つの手順）",
+  "source_url": "https://www.maff.go.jp/j/syouan/seisaku/solanine/yobou/yobou.html",
+  "theme": "sun",
+  "variant": {
+   "hook": 1,
+   "compare": 1,
+   "steps": 0,
+   "thumb": 1
+  },
+  "metricool": "未予約（認証切れ。7:30 を過ぎたため出さず。動画は lh/20261201/ に保管）"
+ },
+ {
+  "date": "2026-12-01",
+  "slot": "1215",
+  "id": "zukai_toppu",
+  "topic": "電子レンジで飲み物が急に噴き出すのはなぜ？（突沸を防ぐ3つのポイント）",
+  "source_url": "https://www.nite.go.jp/data/000005070.pdf",
+  "source_url2": "https://www.nite.go.jp/data/000003906.pdf",
+  "theme": "berry",
+  "variant": {
+   "hook": 0,
+   "compare": 1,
+   "steps": 0,
+   "thumb": 0
+  },
+  "metricool": "ok（予約 id=448702362。自動実行時は認証切れ→12/1 10:20 に手動で予約）"
+ },
+ {
+  "date": "2026-12-01",
+  "slot": "1900",
+  "id": "zukai_seidenki",
+  "topic": "重ね着で静電気が起きるのはなぜ？（素材の組み合わせと防ぐ3つのコツ）",
+  "source_url": "https://kaden.watch.impress.co.jp/docs/news/1655875.html",
+  "theme": "fresh",
+  "variant": {
+   "hook": 1,
+   "compare": 1,
+   "steps": 0,
+   "thumb": 1
+  },
+  "metricool": "ok（予約 id=448702462。自動実行時は認証切れ→12/1 10:20 に手動で予約）"
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "0730",
+  "id": "zukai_tamago_hozon",
+  "topic": "スーパーの卵が常温なのに家では冷蔵するのはなぜ？（結露と長持ちさせる3つの手順）",
+  "source_url": "https://weathernews.jp/news/202403/140145/",
+  "source_url2": "https://panasonic.jp/life/food/110098.html",
+  "theme": "warm",
+  "variant": {
+   "hook": 0,
+   "compare": 0,
+   "steps": 1,
+   "thumb": 2
+  },
+  "metricool": "ok id=450135859"
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "1215",
+  "id": "zukai_kaitou",
+  "topic": "冷凍した鶏肉、常温で解凍しない方がいいのはなぜ？（ドリップとおいしく解凍する3つのコツ）",
+  "source_url": "https://panasonic.jp/life/food/110179.html",
+  "source_url2": "https://panasonic.jp/life/food/110138.html",
+  "theme": "berry",
+  "variant": {
+   "hook": 1,
+   "compare": 0,
+   "steps": 1,
+   "thumb": 2
+  },
+  "metricool": "ok id=450165958"
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "1900",
+  "id": "zukai_kibami",
+  "topic": "白い服が黄ばむのはなぜ？（皮脂の酸化と、防ぐ3つの習慣・しまい洗い）",
+  "source_url": "https://kadenfan.hitachi.co.jp/support/wash/q_a/a87.html",
+  "source_url2": "https://kaden.watch.impress.co.jp/docs/news/1628183.html",
+  "theme": "fresh",
+  "variant": {
+   "hook": 0,
+   "compare": 0,
+   "steps": 1,
+   "thumb": 0
+  },
+  "metricool": "ok id=450188795"
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "0730",
+  "id": "zukai_hachimitsu",
+  "topic": "はちみつが白く固まるのはなぜ？（結晶と、元に戻す湯せんのコツ）",
+  "source_url": "https://kensa.coop-kobe.net/naruhodo009.pdf ; https://www.zennoh.or.jp/kn/about/pr/P08%E3%80%80%E3%81%AF%E3%81%A1%E3%81%BF%E3%81%A4%20.pdf",
+  "theme": "sun",
+  "variant": {
+   "hook": 1,
+   "compare": 1,
+   "steps": 0,
+   "thumb": 1
+  },
+  "vis": [
+   "hook",
+   "myth",
+   "zoom",
+   "split",
+   "checklist",
+   "compare",
+   "caution",
+   "end"
+  ],
+  "metricool": "ok id=451652657"
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "1215",
+  "id": "zukai_hoon",
+  "topic": "炊飯器で保温したご飯が黄色くなるのはなぜ？（メイラード反応と、おいしさを守る4つのコツ）",
+  "source_url": "https://panasonic.jp/life/food/110131.html ; https://kadenfan.hitachi.co.jp/support/kitchen/q_a/help21.html",
+  "theme": "berry",
+  "variant": {
+   "hook": 2,
+   "compare": 1,
+   "steps": 0,
+   "thumb": 0
+  },
+  "vis": [
+   "hook",
+   "gauge",
+   "zoom",
+   "split",
+   "myth",
+   "checklist",
+   "compare",
+   "end"
+  ],
+  "metricool": "ok id=451675428"
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "1900",
+  "id": "zukai_towel",
+  "topic": "タオルがゴワゴワになるのはなぜ？（パイルのつぶれ・乾かしすぎと、ふんわり保つ4つのコツ）",
+  "source_url": "https://panasonic.jp/life/housework/100016.html",
+  "theme": "fresh",
+  "variant": {
+   "hook": 1,
+   "compare": 1,
+   "steps": 0,
+   "thumb": 1
+  },
+  "vis": [
+   "hook",
+   "zoom",
+   "flow",
+   "compare",
+   "split",
+   "checklist",
+   "caution",
+   "end"
+  ],
+  "metricool": "ok id=451704765"
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "1215",
+  "id": "kane_bonus_wariai",
+  "topic": "ボーナスが気づけば消えている→入る前に貯める割合を決めて入った日に移す（3割なら5年で120万円）",
+  "source_url": "計算（手取り40万円×年2回・3割または1割を先に分ける・利息なし・金額は仮の例）",
+  "theme": "noir",
+  "variant": {
+   "hook": 2,
+   "compare": 0,
+   "steps": 0,
+   "thumb": 1
+  },
+  "vis": [
+   "hook",
+   "story",
+   "line",
+   "checklist",
+   "end"
+  ],
+  "account": "金のなるき",
+  "metricool": "ok id=453348165（12:15予約。TikTok・YouTubeとも PENDING）"
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "1900",
+  "id": "kane_subsc_meisai",
+  "topic": "毎月なぜかお金が減っている→明細で使っていないサブスクを見つけて公式の方法で解約（月1,000円で年1万2千円）",
+  "source_url": "https://www.kokusen.go.jp/mimamori/mj_mailmag/mj-shinsen545.html",
+  "source_url2": "https://www.kokusen.go.jp/news/data/n-20211007_1.html",
+  "theme": "noir2",
+  "variant": {
+   "hook": 2,
+   "compare": 0,
+   "steps": 0,
+   "thumb": 0
+  },
+  "vis": [
+   "hook",
+   "myth",
+   "bars",
+   "checklist",
+   "end"
+  ],
+  "account": "金のなるき",
+  "metricool": "ok id=453358840（19:00予約。TikTok・YouTubeとも PENDING）"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "0730",
+  "id": "kane_furusato_shinsei",
+  "topic": "ふるさと納税、寄附しただけで終わっていないか→ワンストップ特例の申請か確定申告をする（3万円寄附なら自己負担2,000円／忘れると3万円）",
+  "source_url": "https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/furusato/mechanism/about.html",
+  "theme": "noir",
+  "variant": {
+   "hook": 2,
+   "compare": 0,
+   "steps": 0,
+   "thumb": 2
+  },
+  "vis": [
+   "hook",
+   "story",
+   "bars",
+   "checklist",
+   "end"
+  ],
+  "account": "金のなるき",
+  "metricool": "ok id=454702709（7:30予約。TikTok・YouTubeとも PENDING）"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "1215",
+  "id": "kane_ribo_tesuryo",
+  "topic": "リボ払いの残高が減らない→利用明細で残高と手数料を確かめ、多めに返せるか確認（残高30万円・年15％の仮定で、月1万円なら手数料約7万8千円／月2万円なら約3万4千円）",
+  "source_url": "https://www.kokusen.go.jp/mimamori/mj_mailmag/mj-shinsen524.html",
+  "theme": "noir2",
+  "variant": {
+   "hook": 2,
+   "compare": 0,
+   "steps": 0,
+   "thumb": 0
+  },
+  "vis": [
+   "hook",
+   "myth",
+   "line",
+   "checklist",
+   "end"
+  ],
+  "account": "金のなるき",
+  "metricool": "ok id=454730474（12:15予約。TikTok・YouTubeとも PENDING）"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "1900",
+  "id": "kane_coolingoff_kikan",
+  "topic": "勢いで契約してしまった→契約書面を出して受け取った日から数え、期間内に記録を残して通知（訪問販売・電話勧誘販売8日間、連鎖販売取引20日間、通信販売は対象外）",
+  "source_url": "https://www.kokusen.go.jp/soudan_now/data/coolingoff.html",
+  "theme": "noir",
+  "variant": {
+   "hook": 2,
+   "compare": 0,
+   "steps": 0,
+   "thumb": 1
+  },
+  "vis": [
+   "hook",
+   "split",
+   "bars",
+   "checklist",
+   "end"
+  ],
+  "account": "金のなるき",
+  "metricool": "ok id=454768999（19:00予約。TikTok・YouTubeとも PENDING）"
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "0730",
+  "id": "kane_iryouhi_ryoshusho",
+  "topic": "今年、病院代が多かった→年内に家族の領収書を集めて合計し、年明けに確定申告（医療費20万円・補てんなしなら控除10万円、所得税の軽減目安は税率5％で5,000円／10％で1万円／20％で2万円）",
+  "source_url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1120.htm",
+  "theme": "noir2",
+  "variant": {
+   "hook": 2,
+   "compare": 0,
+   "steps": 0,
+   "thumb": 1
+  },
+  "vis": [
+   "hook",
+   "story",
+   "bars",
+   "myth",
+   "checklist",
+   "end"
+  ],
+  "account": "金のなるき",
+  "metricool": "ok id=455776903（7:30予約。TikTok・YouTubeとも PENDING）"
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "1215",
+  "id": "kane_nisa_hikazei",
+  "topic": "NISAがよく分からないまま→最初は税金の違いだけ知り、口座は1人1つ・18歳以上・金融庁サイトで確認（利益10万円なら通常は税金約2万円、NISA口座は非課税）",
+  "source_url": "https://www.fsa.go.jp/policy/nisa2/know/index.html",
+  "theme": "noir",
+  "variant": {
+   "hook": 2,
+   "compare": 0,
+   "steps": 0,
+   "thumb": 2
+  },
+  "vis": [
+   "hook",
+   "split",
+   "bars",
+   "zoom",
+   "checklist",
+   "end"
+  ],
+  "account": "金のなるき",
+  "metricool": "ok id=455790332（12:15予約。TikTok・YouTubeとも PENDING）"
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "1900",
+  "id": "kane_kanpukin_atm",
+  "topic": "「お金が戻ります」と電話が来た→ATMへは行かず、家族や警察に相談し、ATMの利用限度額を下げておく（ATMに還付金を受け取る機能はない。認知件数は2020年1,804件→2023年4,184件、2023年の被害総額51億2,810万円）",
+  "source_url": "https://www.zenginkyo.or.jp/hanzai/5395/",
+  "theme": "noir2",
+  "variant": {
+   "hook": 2,
+   "compare": 0,
+   "steps": 0,
+   "thumb": 0
+  },
+  "vis": [
+   "hook",
+   "story",
+   "myth",
+   "line",
+   "checklist",
+   "end"
+  ],
+  "account": "金のなるき",
+  "metricool": "ok id=455812888（19:00予約。TikTok・YouTubeとも PENDING。1回目は動画の取得が時間切れ、同じ入力の再試行で成功）"
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "0730",
+  "id": "kane_shobyo_teate",
+  "topic": "病気で休んだら収入が止まる不安→加入している健康保険と傷病手当金の条件・申請先を確かめる（連続3日の待期のあと4日目から、通算1年6か月。標準報酬月額の平均30万円なら1日約6,667円・30日で約20万円）",
+  "source_url": "https://www.kyoukaikenpo.or.jp/benefit/injury_and_sickness_allowance/index.html",
+  "theme": "noir",
+  "variant": {
+   "hook": 2,
+   "compare": 0,
+   "steps": 0,
+   "thumb": 0
+  },
+  "vis": [
+   "hook",
+   "story",
+   "timeline",
+   "bars",
+   "checklist",
+   "end"
+  ],
+  "account": "金のなるき",
+  "metricool": "ok id=456807022（7:30予約。TikTok・YouTubeとも PENDING）"
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "1215",
+  "id": "kane_yokin_hoken",
+  "topic": "預金を1つの銀行にまとめている→通帳で同じ金融機関の合計・預金の種類・外貨預金の有無を確かめる（利息のつく預金は1金融機関ごとに1人元本1,000万円と利息まで、決済用預金は全額保護、外貨預金は対象外。1,500万円の例）",
+  "source_url": "https://www.dic.go.jp/yokinsha/page_000016.html",
+  "theme": "noir2",
+  "variant": {
+   "hook": 2,
+   "compare": 0,
+   "steps": 0,
+   "thumb": 1
+  },
+  "vis": [
+   "hook",
+   "myth",
+   "bars",
+   "split",
+   "checklist",
+   "end"
+  ],
+  "account": "金のなるき",
+  "metricool": "ok id=456825526（12:15予約。TikTok・YouTubeとも PENDING）"
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "1900",
+  "id": "kane_sumaho_plan",
+  "topic": "スマホ代が高い気がする→マイページでデータ通信量・通話明細・オプションを確かめ、合うプランを選び不要なオプションを外す（総務省調査：月5,000円以上の人31.2％・2,000円台15.3％＝2021年12月、新料金プランで安くなった人の平均は年間約2万3千円＝2022年2月）",
+  "source_url": "https://www.soumu.go.jp/menu_seisaku/ictseisaku/keitai_portal/norikae_1.html",
+  "source_url2": "https://www.soumu.go.jp/menu_seisaku/ictseisaku/keitai_portal/souron.html",
+  "theme": "noir",
+  "variant": {
+   "hook": 2,
+   "compare": 0,
+   "steps": 0,
+   "thumb": 1
+  },
+  "vis": [
+   "hook",
+   "zoom",
+   "bars",
+   "myth",
+   "checklist",
+   "end"
+  ],
+  "account": "金のなるき",
+  "metricool": "ok id=456864125（19:00予約。TikTok・YouTubeとも PENDING）"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "0730",
+  "id": "kane_nencho_seimeihoken",
+  "topic": "年末調整、これで合ってる？→保険会社から届く控除証明書を探し、保険料控除申告書に書いて勤め先へ出す（新契約は年8万円超で控除4万円、令和8・9年分は23歳未満の扶養親族がいれば一般の生命保険料の上限6万円。控除4万円×所得税率10％＝4,000円）",
+  "source_url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1140.htm",
+  "source_url2": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2260.htm",
+  "theme": "noir2",
+  "variant": {
+   "hook": 2,
+   "compare": 0,
+   "steps": 0,
+   "thumb": 2
+  },
+  "vis": [
+   "hook",
+   "story",
+   "line",
+   "split",
+   "checklist",
+   "end"
+  ],
+  "account": "金のなるき",
+  "metricool": "ok id=458367775（7:30予約。TikTok・YouTubeとも PENDING）"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "1215",
+  "id": "kane_ideco_koujo",
+  "topic": "老後のお金がなんとなく不安→iDeCoの掛金は全額が所得控除になると知り、自分の上限と「60歳まで原則引き出せない」ことを確かめる（月1万円で年3万6千円＝所得税20％・住民税10％の場合。2026年12月から拠出限度額引き上げ）",
+  "source_url": "https://www.mhlw.go.jp/web_magazine/column/20261020.html",
+  "source_url2": "https://www.mhlw.go.jp/content/12500000/000987623.pdf",
+  "theme": "noir",
+  "variant": {
+   "hook": 2,
+   "compare": 0,
+   "steps": 0,
+   "thumb": 0
+  },
+  "vis": [
+   "hook",
+   "split",
+   "bars",
+   "myth",
+   "checklist",
+   "end"
+  ],
+  "account": "金のなるき",
+  "metricool": "ok id=458395992（12:15予約。TikTok・YouTubeとも PENDING）"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "1900",
+  "id": "kane_jidouteate_shinsei",
+  "topic": "子育てのお金が足りるか心配→児童手当の申請期限（出生・転入の翌日から15日以内）と振り込み（偶数月）を確かめる（3歳未満 月1万5千円・3歳〜高校生年代 月1万円・第3子以降3万円。第1子・第2子で1人あたり目安234万円。申請が遅れた月分は原則受け取れない）",
+  "source_url": "https://www.cfa.go.jp/policies/kokoseido/jidouteate/annai",
+  "source_url2": "https://www.cfa.go.jp/policies/kokoseido/jidouteate/mottoouen",
+  "theme": "noir2",
+  "variant": {
+   "hook": 2,
+   "compare": 0,
+   "steps": 0,
+   "thumb": 2
+  },
+  "vis": [
+   "hook",
+   "timeline",
+   "line",
+   "myth",
+   "checklist",
+   "end"
+  ],
+  "account": "金のなるき",
+  "metricool": "ok id=458415687（19:00予約。TikTok・YouTubeとも PENDING）"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "0730",
+  "id": "kane_taishoku_shinkokusho",
+  "topic": "退職金、税金でいくら引かれるのか→自分の勤続年数から退職所得控除を出し、「退職所得の受給に関する申告書」を退職前に勤め先へ出す（控除は勤続20年以下40万円×年数、20年超は800万円＋70万円×超えた年数。勤続30年で1,500万円。出さないと退職金の20.42％が源泉徴収され確定申告で精算。令和8年4月1日現在法令等）",
+  "source_url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1420.htm",
+  "theme": "noir",
+  "variant": {
+   "hook": 2,
+   "compare": 0,
+   "steps": 0,
+   "thumb": 1
+  },
+  "vis": [
+   "hook",
+   "myth",
+   "line",
+   "split",
+   "checklist",
+   "end"
+  ],
+  "account": "金のなるき",
+  "metricool": "ok id=459874728（7:30予約。TikTok・YouTubeとも PENDING）"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "1215",
+  "id": "kane_toushin_shintakuhoshu",
+  "topic": "積み立てている投資信託の手数料を言えない→目論見書で信託報酬（年何％か）と購入時・解約時の費用を確かめる（信託報酬は保有期間中、保有額に応じて日々かかる費用。計算：毎月3万円・20年・年3％と仮定で、信託報酬 年1％なら約884万円／年0.1％なら約974万円、差は約90万円）",
+  "source_url": "https://www.fsa.go.jp/policy/nisa2/about/nisa2024/slide_202406.pdf",
+  "theme": "noir2",
+  "variant": {
+   "hook": 2,
+   "compare": 0,
+   "steps": 0,
+   "thumb": 2
+  },
+  "vis": [
+   "hook",
+   "timeline",
+   "bars",
+   "story",
+   "checklist",
+   "end"
+  ],
+  "account": "金のなるき",
+  "metricool": "ok id=459894993（12:15予約。TikTok・YouTubeとも PENDING）"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "1900",
+  "id": "kane_nenkin_teikibin",
+  "topic": "年金、自分はいくらもらえるのか不安→毎年誕生月に届くねんきん定期便（手元になければねんきんネット）で加入期間・見込額・納付状況を確かめ、もれや誤りは年金事務所へ（50歳未満はこれまでの加入実績に応じた額、50歳以上は老齢年金の見込額。繰下げは1か月0.7％増、65歳＝100として70歳142・75歳184）",
+  "source_url": "https://www.nenkin.go.jp/service/nenkinkiroku/torikumi/teikibin/20150331-05.html",
+  "theme": "noir",
+  "variant": {
+   "hook": 2,
+   "compare": 0,
+   "steps": 0,
+   "thumb": 0
+  },
+  "vis": [
+   "hook",
+   "zoom",
+   "split",
+   "line",
+   "checklist",
+   "end"
+  ],
+  "account": "金のなるき",
+  "metricool": "ok id=459925451（19:00予約。TikTok・YouTubeとも PENDING）"
+ }
+]
