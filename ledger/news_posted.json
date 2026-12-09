@@ -214,5 +214,37 @@
   "duration": 81.5,
   "metricool": "ok（id=461609068。08:01 公開。TikTok・YouTube・Instagram とも公開を確認）",
   "images": "Flow（3枚。残り3枚は受け渡しに届かずカードで代替）"
+ },
+ {
+  "date": "2026-12-10",
+  "time": "08:48",
+  "id": "news_1210_0825_frb",
+  "topic": "米FRBが0.25%利上げ（4〜4.25%）トランプ大統領は批判",
+  "keywords": [
+   "FRB",
+   "FOMC",
+   "利上げ",
+   "ウォーシュ議長",
+   "トランプ大統領",
+   "円安"
+  ],
+  "title": [
+   "米FRBが0.25%利上げ 全会一致",
+   "トランプ氏「経済を殺す」と批判"
+  ],
+  "sources": [
+   "NHK 2026-12-10 4:06 https://news.web.nhk/newsweb/na/nd-20261209de89307（利上げ決定・2会合ぶり・背景。冒頭部分）",
+   "NHK 2026-12-10 7:09 https://news.web.nhk/newsweb/na/nd-20261210de89351（円相場。冒頭部分）",
+   "テレビ朝日系(ANN) 2026-12-10 https://news.ksb.co.jp/ann/article/17120305",
+   "共同通信 2026-12-10 4:08 https://www.oanda.jp/lab-education/market_news/kn_2026121001000895/",
+   "外為どっとコム 2026-12-10 https://www.gaitame.com/media/entry/2026/12/10/072944（票決・見通し・会見・円相場）",
+   "トランプ大統領の批判：BBC配信(AOL) https://www.aol.com/articles/federal-hikes-us-interest-rate-210641000.html ／共同通信・ANN（見出しで確認）",
+   "10月PCE物価 3.8%：日本経済新聞（見出し）・財経新聞 2026-11-26（見出し）・BBC配信(AOL)",
+   "今夜の11月CPI：CBS News https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/ ／みんかぶ（見出し）"
+  ],
+  "video": "news/20261210/0838_news_1210_0825_frb.mp4",
+  "duration": 76.9,
+  "metricool": "ok（id=461656758。08:48 予約。TikTok・YouTube・Instagram）",
+  "images": "Flow（4枚。会見の1枚は受け渡しに届かず会議室の画像で代替）"
  }
 ]
