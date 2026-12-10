@@ -805,5 +805,29 @@
   ],
   "account": "金のなるき",
   "metricool": "ok id=462997377（7:30予約。TikTok・YouTubeとも PENDING）"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "1215",
+  "id": "kane_yobi_3kagetsu",
+  "topic": "急な出費のたびに貯金が消える→1か月の生活費を書き出して3倍し、予備のお金を別の口座へ自動で移す（日本FP協会：緊急予備資金は一般に生活費の3〜6か月分、これから貯める人はまず3か月分。計算：生活費20万円×3＝60万円、月2万円で30か月・利息なし）",
+  "source_url": "https://www.jafp.or.jp/personal_finance/fresh/anshinbook/files/anshinbook_1.pdf",
+  "theme": "noir2",
+  "variant": {
+   "hook": 2,
+   "compare": 0,
+   "steps": 0,
+   "thumb": 2
+  },
+  "vis": [
+   "hook",
+   "myth",
+   "split",
+   "line",
+   "checklist",
+   "end"
+  ],
+  "account": "金のなるき",
+  "metricool": "ok id=463022134（12:15予約。TikTok・YouTubeとも PENDING）"
  }
 ]
