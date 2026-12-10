@@ -729,5 +729,31 @@
   ],
   "account": "金のなるき",
   "metricool": "ok id=459925451（19:00予約。TikTok・YouTubeとも PENDING）"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "1215",
+  "id": "kane_zaikei_tenbiki",
+  "topic": "貯金が続かない→勤め先に財形貯蓄（給料からの天引き）があるか社内の案内や総務・人事で確かめ、なければ自動積立（毎月3万円で5年180万円・利息なし。一般財形は貯蓄開始から1年で払い出せる。導入企業は令和6年28.9％）",
+  "source_url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000105724.html",
+  "source_url2": "https://www.mhlw.go.jp/content/11909000/001723725.pdf ; https://www.zaikei.taisyokukin.go.jp/service/save/general.php",
+  "theme": "noir",
+  "variant": {
+   "hook": 2,
+   "compare": 0,
+   "steps": 0,
+   "thumb": 1
+  },
+  "vis": [
+   "hook",
+   "story",
+   "split",
+   "line",
+   "myth",
+   "checklist",
+   "end"
+  ],
+  "account": "金のなるき",
+  "metricool": "ok id=461787956（12:15予約。TikTok・YouTubeとも PENDING）"
  }
 ]
