@@ -472,5 +472,33 @@
   "duration": 78.3,
   "metricool": "ok（id=462499860。23:39 公開。TikTok・YouTube・Instagram とも公開を確認）",
   "images": "Flow（6枚）"
+ },
+ {
+  "date": "2026-12-11",
+  "time": "07:33",
+  "id": "news_1211_0715_netanyahu",
+  "topic": "イスラエル ネタニヤフ首相が退陣、国会が新政権を信任（賛成58・反対50）、新首相にアイゼンコット氏",
+  "keywords": [
+   "ネタニヤフ",
+   "アイゼンコット",
+   "イスラエル",
+   "政権交代",
+   "新政権"
+  ],
+  "title": [
+   "ネタニヤフ首相が退陣",
+   "イスラエルで4年ぶり政権交代"
+  ],
+  "sources": [
+   "共同通信（Yahoo!ニュース）12/11 06:09",
+   "NHK 12/11 05:32",
+   "AFPBB News 12/10 14:44",
+   "PBS NewsHour（AP）12/10",
+   "The Times of Israel 12/10"
+  ],
+  "video": "news/20261211/0715_news_1211_0715_netanyahu.mp4",
+  "duration": 71.9,
+  "metricool": "ok（id=463147305。07:43 予約。TikTok・YouTube・Instagram）",
+  "images": "Flow（5枚・受け渡し 20261211_0721）"
  }
 ]
