@@ -755,5 +755,30 @@
   ],
   "account": "金のなるき",
   "metricool": "ok id=461787956（12:15予約。TikTok・YouTubeとも PENDING）"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "1900",
+  "id": "kane_sns_toushi_touroku",
+  "topic": "SNSでもうかる投資の話が届いた→振り込む前に金融庁のサイトで業者の登録と電話番号を確かめ、振込先が個人名義なら振り込まず、迷ったら#9110へ（SNS型投資詐欺の認知件数は2024年6,413件→2025年9,523件、既遂1件あたり約1,358万円。警察庁・確定値）",
+  "source_url": "https://www.npa.go.jp/bureau/safetylife/sos47/new-topics/260605/01.html",
+  "source_url2": "https://www.fsa.go.jp/ordinary/chuui/highrisk.html ; https://www.fsa.go.jp/receipt/soudansitu/advice03-2.html ; https://www.caa.go.jp/policies/policy/consumer_policy/caution/caution_036/",
+  "theme": "noir2",
+  "variant": {
+   "hook": 2,
+   "compare": 0,
+   "steps": 0,
+   "thumb": 2
+  },
+  "vis": [
+   "hook",
+   "timeline",
+   "bars",
+   "myth",
+   "checklist",
+   "end"
+  ],
+  "account": "金のなるき",
+  "metricool": "ok id=461818102（19:00予約。TikTok・YouTubeとも PENDING）"
  }
 ]
