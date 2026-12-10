@@ -332,5 +332,34 @@
   "duration": 74.0,
   "metricool": "ok（id=462111794。18:46 公開。TikTok・YouTube・Instagram とも公開を確認）",
   "images": "Flow（5枚）"
+ },
+ {
+  "date": "2026-12-10",
+  "time": "19:55",
+  "id": "news_1210_1925_missile",
+  "topic": "北朝鮮が2日連続で弾道ミサイル発射（12/10 少なくとも2発と防衛省）",
+  "keywords": [
+   "北朝鮮",
+   "弾道ミサイル",
+   "防衛省",
+   "EEZ"
+  ],
+  "title": [
+   "北朝鮮が弾道ミサイル発射",
+   "2日連続 少なくとも2発"
+  ],
+  "sources": [
+   "共同通信 2026-12-10 18:09（防衛省発表：西岸付近から少なくとも2発・日本海に落下・変則軌道を分析） https://news.yahoo.co.jp/articles/e86a1a0d9b0e7cbc99a9c5776e7e92e7d5326930",
+   "ANN（KSB）2026-12-10 17:25（午後4時ごろ・平壌一帯・北朝鮮メディア未公表・来週G20） https://news.ksb.co.jp/ann/article/17122560",
+   "AFP 2026-12-10 18:52（複数の短距離弾道ミサイル・米韓の非核化声明） https://www.afpbb.com/articles/-/3666808",
+   "時事（nippon.com）2026-12-10 https://www.nippon.com/en/articles/-/58722",
+   "新潟日報（共同）2026-12-10 見出し（EEZ外に落下か） https://niigata-nippo.co.jp/articles/-/959195",
+   "Jディフェンスニュース 2026-12-09（防衛省発表：9日の飛翔距離・被害・抗議） https://j-defense.ikaros.jp/docs/mod/006461.html",
+   "朝雲新聞 2026-12-09 https://www.asagumo-news.com/post/26120912"
+  ],
+  "video": "news/20261210/1945_news_1210_1925_missile.mp4",
+  "duration": 74.9,
+  "metricool": "ok（id=462193153。19:55 予約。TikTok・YouTube・Instagram）",
+  "images": "Flow"
  }
 ]
