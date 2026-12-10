@@ -275,5 +275,34 @@
   "duration": 77.3,
   "metricool": "ok（id=461828435。12:44 公開。TikTok・YouTube・Instagram とも公開を確認）",
   "images": "Flow（6枚）"
+ },
+ {
+  "date": "2026-12-10",
+  "time": "13:46",
+  "id": "news_1210_1325_bonus",
+  "topic": "国家公務員に冬のボーナス 平均約78万3600円（5年連続増）",
+  "keywords": [
+   "国家公務員",
+   "冬のボーナス",
+   "人事院勧告",
+   "内閣人事局",
+   "期末手当"
+  ],
+  "title": [
+   "国家公務員に冬のボーナス",
+   "平均78万円 5年連続の増額"
+  ],
+  "sources": [
+   "テレビ朝日系(ANN) 2026-12-10 11:00「国家公務員に冬のボーナス 5年連続の増額」 https://news.ksb.co.jp/ann/article/17120802",
+   "デイリースポーツ 2026-12-10「国家公務員に冬ボーナス、５％増」（平均年齢・勧告の内容・改正給与法の施行・事務次官・局長級） https://www.daily.co.jp/society/economics/2026/12/10/0021122011.shtml",
+   "NHK 2026-12-10 11:00（冒頭部分。平均額・増額・5年連続） https://news.web.nhk/newsweb/na/nd-20261210de89377",
+   "日テレNEWS 2026-12-10（KioskNews掲載。議長・国会議員・最高裁長官の額） https://kiosknews.app/article/c59772fc6864d351",
+   "LIMO 2026-12-10（内閣人事局の発表資料の数字） https://limo.media/articles/-/152014",
+   "労働政策研究・研修機構 2026年10月号（8月の人事院勧告） https://www.jil.go.jp/kokunai/blt/backnumber/2026/10/other_01.html"
+  ],
+  "video": "news/20261210/1336_news_1210_1325_bonus.mp4",
+  "duration": 75.1,
+  "metricool": "ok（id=461866781。13:46 予約。TikTok・YouTube・Instagram）",
+  "images": "Flow（4枚）"
  }
 ]
