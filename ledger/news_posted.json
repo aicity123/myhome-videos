@@ -448,5 +448,29 @@
   "duration": 74.5,
   "metricool": "ok（id=462427700。22:52 公開。TikTok・YouTube・Instagram とも公開を確認）",
   "images": "Flow（6枚）"
+ },
+ {
+  "date": "2026-12-10",
+  "time": "23:39",
+  "id": "news_1210_2309_zenginkyo",
+  "topic": "全銀協の個人信用情報センターに不正アクセス 約12万4千人の情報漏えいの可能性",
+  "keywords": [
+   "全銀協",
+   "全国銀行個人信用情報センター",
+   "不正アクセス",
+   "個人情報流出"
+  ],
+  "title": [
+   "全銀協に不正アクセス",
+   "12万人の情報流出か"
+  ],
+  "sources": [
+   "全国銀行協会 2026-12-10 発表 https://www.zenginkyo.or.jp/news/2026/n121001/",
+   "共同通信（デイリースポーツ掲載）2026-12-10 https://www.daily.co.jp/society/main/2026/12/10/0021124419.shtml"
+  ],
+  "video": "news/20261210/2328_news_1210_2309_zenginkyo.mp4",
+  "duration": 78.3,
+  "metricool": "ok（id=462499860。23:39 予約。TikTok・YouTube・Instagram）",
+  "images": "Flow（6枚）"
  }
 ]
