@@ -361,5 +361,34 @@
   "duration": 74.9,
   "metricool": "ok（id=462193153。19:55 公開。TikTok・YouTube・Instagram とも公開を確認）",
   "images": "Flow"
+ },
+ {
+  "date": "2026-12-10",
+  "time": "20:44",
+  "id": "news_1210_2025_license",
+  "topic": "金明輝氏（J1福岡 元監督）の指導者ライセンス失効を日本サッカー協会が報告",
+  "keywords": [
+   "金明輝",
+   "指導者ライセンス",
+   "日本サッカー協会",
+   "アビスパ福岡"
+  ],
+  "title": [
+   "金明輝氏 指導者資格が失効",
+   "日本サッカー協会 最も重い処分"
+  ],
+  "sources": [
+   "サッカーキング 2026-12-10 19:25（失効・最も重い処分・委員長の説明・再取得の条件） https://www.soccer-king.jp/news/japan/jl/20261210/2236767.html",
+   "FOOTBALL ZONE 2026-12-10（理事会・最も重い失効・最大2年・再取得を妨げない） https://www.football-zone.net/archives/689983",
+   "スポニチアネックス 2026-12-10（Yahoo!トピックスの冒頭部分） https://news.yahoo.co.jp/pickup/6605750",
+   "サッカーキング 2026-01-14（福岡の調査報告） https://www.soccer-king.jp/news/japan/jl/20260114/2115287.html",
+   "J-CASTニュース 2026-01-15（福岡の説明） https://www.j-cast.com/2026/01/15511017.html",
+   "デイリースポーツ 2022-03-10（A級への降級） https://www.daily.co.jp/soccer/2022/03/10/0015124267.shtml",
+   "ゲキサカ（2024年2月の再取得） https://web.gekisaka.jp/news/jleague/detail/%3F401513-401513-fl"
+  ],
+  "video": "news/20261210/2033_news_1210_2025_license.mp4",
+  "duration": 69.8,
+  "metricool": "ok（id=462255723。20:44 予約。公開は未確認）",
+  "images": "Flow"
  }
 ]
