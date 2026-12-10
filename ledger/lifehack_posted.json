@@ -780,5 +780,30 @@
   ],
   "account": "金のなるき",
   "metricool": "ok id=461818102（19:00予約。TikTok・YouTubeとも PENDING）"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "0730",
+  "id": "kane_kougaku_jougen",
+  "topic": "入院や手術でいくら払うか不安→高額療養費の上限を知り、マイナ保険証の登録（使わないなら限度額適用認定証の事前申請）と自分の区分を確かめる（令和8年8月〜令和9年7月・70歳未満区分ウ：85,800円＋（総医療費−286,000円）×1％、医療費100万円なら92,940円で3割30万円との差約20万7千円。年間上限53万円）",
+  "source_url": "https://www.kyoukaikenpo.or.jp/benefit/high_cost_medical_expenses/002",
+  "source_url2": "https://www.kyoukaikenpo.or.jp/benefit/high_cost_medical_expenses/001/index.html ; https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/juuyou/kougakuiryou/index.html",
+  "theme": "noir2",
+  "variant": {
+   "hook": 2,
+   "compare": 0,
+   "steps": 0,
+   "thumb": 0
+  },
+  "vis": [
+   "hook",
+   "myth",
+   "bars",
+   "zoom",
+   "checklist",
+   "end"
+  ],
+  "account": "金のなるき",
+  "metricool": "ok id=462997377（7:30予約。TikTok・YouTubeとも PENDING）"
  }
 ]
