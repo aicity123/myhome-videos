@@ -420,5 +420,33 @@
   "duration": 78.9,
   "metricool": "ok（id=462335117。21:44 公開。TikTok・YouTube・Instagram とも公開を確認）",
   "images": "Flow（6枚）"
+ },
+ {
+  "date": "2026-12-10",
+  "time": "22:52",
+  "id": "news_1210_2220_genzei",
+  "topic": "食料品の消費税1%法案 会期内の成立が困難、国会は会期延長へ調整",
+  "keywords": [
+   "消費税",
+   "減税",
+   "食料品",
+   "会期延長",
+   "参議院"
+  ],
+  "title": [
+   "食料品の消費税1%法案",
+   "会期内の成立困難 国会延長へ"
+  ],
+  "sources": [
+   "共同通信（デイリースポーツ掲載）2026-12-10「臨時国会、会期延長で最終調整」https://www.daily.co.jp/society/main/2026/12/10/0021123355.shtml",
+   "テレビ朝日系(ANN)（KSB掲載）2026-12-10「消費減税法案 会期内成立は困難な情勢 1週間程度の会期延長へ」https://news.ksb.co.jp/ann/article/17122678",
+   "時事通信（nippon.com掲載）2026-12-09「消費減税、11日の採決提案＝立民拒否、会期延長の公算」https://www.nippon.com/ja/articles/-/58660",
+   "時事通信（nippon.com掲載）2026-10-09「消費減税法案が閣議決定」https://www.nippon.com/ja/news/yjj2026100900138/",
+   "OANDA 2026-11-09「食料品の消費税1%法案が衆院通過」https://www.oanda.jp/lab-education/market_news/20261109_food_consumption_tax_cut/"
+  ],
+  "video": "news/20261210/2241_news_1210_2220_genzei.mp4",
+  "duration": 74.5,
+  "metricool": "ok（id=462427700。22:52 予約。TikTok・YouTube・Instagram）",
+  "images": "Flow（6枚）"
  }
 ]
