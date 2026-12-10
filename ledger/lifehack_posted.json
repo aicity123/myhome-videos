@@ -829,5 +829,30 @@
   ],
   "account": "金のなるき",
   "metricool": "ok id=463022134（12:15予約。TikTok・YouTubeとも PENDING）"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "1900",
+  "id": "kane_danbou_tsuyosa",
+  "topic": "冬の電気代がこわい→暖房を消さずに強さをひとつ下げる（資源エネルギー庁の目安・年間：電気カーペット3畳 強→中 約5,770円、エアコン暖房21→20℃ 約1,650円、電気こたつ 強→中 約1,520円、単純合計8,940円。31円/kWh＝令和4年7月の目安単価）",
+  "source_url": "https://www.enecho.meti.go.jp/category/saving_and_new/saving/general/howto/airconditioning/",
+  "source_url2": "https://www.enecho.meti.go.jp/category/saving_and_new/saving/general/howto/",
+  "theme": "noir",
+  "variant": {
+   "hook": 2,
+   "compare": 0,
+   "steps": 0,
+   "thumb": 1
+  },
+  "vis": [
+   "hook",
+   "story",
+   "bars",
+   "zoom",
+   "checklist",
+   "end"
+  ],
+  "account": "金のなるき",
+  "metricool": "ok id=463063034（19:00予約。TikTok・YouTubeとも PENDING）"
  }
 ]
