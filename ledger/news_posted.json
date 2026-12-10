@@ -304,5 +304,33 @@
   "duration": 75.1,
   "metricool": "ok（id=461866781。13:46 公開。TikTok・YouTube・Instagram とも公開を確認）",
   "images": "Flow（4枚）"
+ },
+ {
+  "date": "2026-12-10",
+  "time": "18:46",
+  "id": "news_1210_1825_hara",
+  "topic": "青学大・原晋監督が来年1月の箱根駅伝を最後に退任と表明",
+  "keywords": [
+   "原晋監督",
+   "青学大",
+   "箱根駅伝",
+   "退任",
+   "相談役"
+  ],
+  "title": [
+   "青学大・原晋監督が退任を表明",
+   "来年1月の箱根駅伝が最後の指揮"
+  ],
+  "sources": [
+   "NHK 2026-12-10 16:17（冒頭部分。退任の意向・総合優勝9回） https://news.web.nhk/newsweb/na/nd-20261210de89619",
+   "デイリースポーツ 2026-12-10（会見・経歴・目標） https://www.daily.co.jp/general/2026/12/10/0021122726.shtml ／ https://www.daily.co.jp/general/2026/12/10/0021123054.shtml",
+   "THE ANSWER 2026-12-10 16:40（退任の経緯・相談役・後任はコーチ4人から） https://the-ans.jp/news/762907/ ／（他校監督の反応） https://the-ans.jp/news/762871",
+   "スポーツニッポン 2026-12-10（Beloud掲載の要約。理由・相談役・後任の見通し） https://www.beloud.com/news/151692717",
+   "東スポWEB 2026-12-10 16:12（前回の大会新記録・今季の成績・早大監督の反応） https://www.tokyo-sports.co.jp/articles/-/412798"
+  ],
+  "video": "news/20261210/1836_news_1210_1825_hara.mp4",
+  "duration": 74.0,
+  "metricool": "ok（id=462111794。18:46 公開予約）",
+  "images": "Flow（5枚）"
  }
 ]
