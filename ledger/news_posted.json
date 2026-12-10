@@ -390,5 +390,35 @@
   "duration": 69.8,
   "metricool": "ok（id=462255723。20:44 公開。TikTok・YouTube・Instagram とも公開を確認）",
   "images": "Flow"
+ },
+ {
+  "date": "2026-12-10",
+  "time": "21:44",
+  "id": "news_1210_2115_akasaka",
+  "topic": "赤坂女性刺傷事件 元自衛官に拘禁刑11年の判決（東京地裁 12/10）",
+  "keywords": [
+   "赤坂",
+   "ライブハウス",
+   "元自衛官",
+   "拘禁刑11年",
+   "判決"
+  ],
+  "title": [
+   "赤坂女性刺傷 元自衛官に判決",
+   "拘禁刑11年 求刑は13年"
+  ],
+  "sources": [
+   "デイリースポーツ（共同通信配信とみられる社会面記事） 2026-12-10 https://www.daily.co.jp/society/national/2026/12/10/0021122717.shtml",
+   "TBS NEWS DIG 2026-12-10 https://news.cube-soft.jp/article/4122632",
+   "テレビ朝日系（ANN・KSB掲載） 2026-12-10 https://news.ksb.co.jp/ann/article/17121985",
+   "NHK 2026-12-10（冒頭部分） https://news.web.nhk/newsweb/na/nd-20261210de89800",
+   "SmartNews掲載の共同通信・産経ニュースのまとめ 2026-12-10",
+   "ANN 2026-12-04（求刑・弁護側） https://news.ksb.co.jp/ann/article/17105749",
+   "デイリースポーツ 2026-12-04（求刑・弁護側） https://www.daily.co.jp/society/national/2026/12/04/0021102596.shtml"
+  ],
+  "video": "news/20261210/2115_news_1210_2115_akasaka.mp4",
+  "duration": 78.9,
+  "metricool": "ok（id=462335117。21:44 予約。TikTok・YouTube・Instagram）",
+  "images": "Flow（6枚）"
  }
 ]
