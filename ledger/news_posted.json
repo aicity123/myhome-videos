@@ -860,5 +860,35 @@
   "duration": 67.9,
   "metricool": "ok（id=463860423。21:45 予約、TikTok・YouTube・Instagram）",
   "images": "Flow（1枚を4場面で使用）"
+ },
+ {
+  "date": "2026-12-11",
+  "time": "22:27",
+  "id": "news_1211_2215_rikuji2",
+  "topic": "【続報】陸自3尉の私的訓練後死亡（松本）小泉防衛相が11日会見で死亡翌日に報告を受けていたと説明・「訓練などと呼ぶに値しない」、指導役は「訓練の認識」と主張",
+  "keywords": [
+   "陸上自衛隊",
+   "3等陸尉",
+   "松本市",
+   "私的訓練",
+   "小泉防衛相",
+   "指導役",
+   "続報"
+  ],
+  "title": [
+   "【続報】陸自隊員の死亡事件",
+   "防衛相「訓練と呼ぶに値しない」"
+  ],
+  "sources": [
+   "SBC信越放送 2026-12-11 https://news.yahoo.co.jp/articles/e303084cd4976b9bec819c10ee21b2d23d681283",
+   "FNNプライムオンライン 2026-12-11 https://news.yahoo.co.jp/articles/ad9403141127eda029c96df833516b8e0d035171",
+   "産経新聞 2026-12-11 https://news.yahoo.co.jp/articles/caf9bd0e2bbb2c443b1d0ac4f3149f3c175d688c",
+   "TBS NEWS DIG 2026-12-11（見出し）",
+   "時事通信 2026-12-11（見出し）"
+  ],
+  "video": "news/20261211/2215_news_1211_2215_rikuji2.mp4",
+  "duration": 80.6,
+  "metricool": "ok（id=463924994。22:36 予約、TikTok・YouTube・Instagram）",
+  "images": "Flow（3枚、受け渡し 20261211_2220。警察・会見室の合成1枚を左右に分けて使用）"
  }
 ]
