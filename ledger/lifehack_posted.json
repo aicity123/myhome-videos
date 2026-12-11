@@ -854,5 +854,31 @@
   ],
   "account": "金のなるき",
   "metricool": "ok id=463063034（19:00予約。TikTok・YouTubeとも PENDING）"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "0730",
+  "id": "kane_fukugyo_20man",
+  "topic": "副業の申告がいるか分からない→収入ではなく所得（収入−必要経費）で20万円を超えるか確かめ、確定申告をしないなら住民税の申告先を確かめる（仮の例：収入30万円−経費12万円＝所得18万円。給与1か所の会社員は給与以外の所得20万円超で確定申告が必要＝国税庁 令和7年4月1日現在法令等。20万円以下でも住民税の申告は原則必要＝横浜市・さいたま市 2026年4月1日更新）",
+  "source_url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1900.htm ; https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1500.htm ; https://www.city.yokohama.lg.jp/kurashi/koseki-zei-hoken/zeikin/faq/answer2.html ; https://www.city.saitama.lg.jp/001/153/004/002/001/002/p094059.html",
+  "theme": "noir",
+  "variant": {
+   "hook": 2,
+   "compare": 0,
+   "steps": 0,
+   "thumb": 1
+  },
+  "vis": [
+   "hook",
+   "zoom",
+   "bars",
+   "split",
+   "checklist",
+   "end"
+  ],
+  "account": "金のなるき",
+  "video": "lh/20261212/0730_kane_fukugyo_20man.mp4",
+  "duration": 76.6,
+  "metricool": "ok id=464536096（7:30予約。TikTok・YouTubeとも PENDING）"
  }
 ]
