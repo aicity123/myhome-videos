@@ -906,5 +906,31 @@
   "video": "lh/20261212/1215_kane_fuka_nenkin.mp4",
   "duration": 77.0,
   "metricool": "ok id=464577613（12:15予約。TikTok・YouTubeとも PENDING）"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "1900",
+  "id": "kane_nise_keisatsu",
+  "topic": "警察を名乗る電話が来た→警察官はSNSやビデオ通話で連絡しないと覚え、着信の番号はうのみにせず一度切って家族に相談し、自分で調べた警察署にかけ直す（令和7年 特殊詐欺の被害額 約1,423.1億円、うちニセ警察詐欺 約1,005.0億円・11,014件＝警察庁 確定値 2026年6月5日公表。手口と注意＝警視庁 2026年4月15日更新）",
+  "source_url": "https://www.npa.go.jp/bureau/safetylife/sos47/new-topics/260605/01.html ; https://www.keishicho.metro.tokyo.lg.jp/kurashi/tokushu/police_officer.html",
+  "theme": "noir2",
+  "variant": {
+   "hook": 2,
+   "compare": 0,
+   "steps": 0,
+   "thumb": 2
+  },
+  "vis": [
+   "hook",
+   "timeline",
+   "bars",
+   "split",
+   "checklist",
+   "end"
+  ],
+  "account": "金のなるき",
+  "video": "lh/20261212/1900_kane_nise_keisatsu.mp4",
+  "duration": 78.8,
+  "metricool": "ok id=464610027（19:00予約。TikTok・YouTubeとも PENDING）"
  }
 ]
