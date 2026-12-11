@@ -583,5 +583,33 @@
   "duration": 66.1,
   "metricool": "ok（id=463298322。10:48 予約、TikTok・YouTube・Instagram）",
   "images": "Flow（5枚、受け渡し 20261211_1020）"
+ },
+ {
+  "date": "2026-12-11",
+  "time": "11:37",
+  "id": "news_1211_1115_rakuten",
+  "topic": "楽天証券 委託先（プレイド KARTE）への不正アクセスで顧客情報が最大約163万件漏えい（12/10 発表）",
+  "keywords": [
+   "楽天証券",
+   "KARTE",
+   "プレイド",
+   "情報漏えい",
+   "不正アクセス"
+  ],
+  "title": [
+   "楽天証券 顧客情報が漏えい",
+   "委託先に不正アクセス 最大163万件"
+  ],
+  "sources": [
+   "読売新聞オンライン（12/11）",
+   "共同通信（12/11）",
+   "ITmedia NEWS（12/11）",
+   "CNET Japan（12/11）",
+   "TechnoEdge（12/11）"
+  ],
+  "video": "news/20261211/1115_news_1211_1115_rakuten.mp4",
+  "duration": 77.1,
+  "metricool": "ok（id=463331285。11:37 予約、TikTok・YouTube・Instagram）",
+  "images": "Flow（3枚、受け渡し 20261211_1120 で受け取り）"
  }
 ]
