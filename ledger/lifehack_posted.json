@@ -880,5 +880,31 @@
   "video": "lh/20261212/0730_kane_fukugyo_20man.mp4",
   "duration": 76.6,
   "metricool": "ok id=464536096（7:30予約。TikTok・YouTubeとも PENDING）"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "1215",
+  "id": "kane_fuka_nenkin",
+  "topic": "老後の年金が国民年金だけで不安→自分が第1号被保険者か・免除や国民年金基金がないかを確かめ、市区町村か年金事務所で付加保険料を申し出る（月400円の上乗せで付加年金は年200円×納付月数。日本年金機構の例：480か月で納付19万2千円・年9万6千円、2年で納付額に届く。申出月から・さかのぼれない。令和8年度の数値）",
+  "source_url": "https://www.nenkin.go.jp/service/kokunen/hokenryo/fukanofu.html ; https://www.nenkin.go.jp/service/mokutekibetsu/kojin/kanyu/index.html",
+  "theme": "noir",
+  "variant": {
+   "hook": 2,
+   "compare": 0,
+   "steps": 0,
+   "thumb": 0
+  },
+  "vis": [
+   "hook",
+   "story",
+   "line",
+   "myth",
+   "checklist",
+   "end"
+  ],
+  "account": "金のなるき",
+  "video": "lh/20261212/1215_kane_fuka_nenkin.mp4",
+  "duration": 77.0,
+  "metricool": "ok id=464577613（12:15予約。TikTok・YouTubeとも PENDING）"
  }
 ]
