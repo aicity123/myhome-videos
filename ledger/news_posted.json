@@ -1115,5 +1115,33 @@
   "duration": 70.0,
   "metricool": "ok（id=464996834。18:34 予約、TikTok・YouTube・Instagram）",
   "images": "Flow（14:15 の同じ事故の続報で取り込んだ4枚を再利用：受け渡し 20261212_1420）"
+ },
+ {
+  "date": "2026-12-12",
+  "time": "19:50",
+  "id": "news_1212_1915_serbia",
+  "topic": "セルビア首都ベオグラード近郊（オブレノバツ市バリチ）の爆薬メーカー「プルバ・イスクラ」工場で12日未明に大規模爆発、負傷者少なくとも600人、死者も報道（人数未確認）、非常事態宣言・住民に避難、原因不明",
+  "keywords": [
+   "セルビア",
+   "爆発",
+   "爆薬工場",
+   "プルバ・イスクラ",
+   "ベオグラード"
+  ],
+  "title": [
+   "セルビアの爆薬工場で大規模爆発",
+   "負傷者は少なくとも600人"
+  ],
+  "sources": [
+   "共同通信 2026-12-12 18:39（ベオグラード近郊の爆発物製造工場で12日に大規模爆発、少なくとも600人が重軽傷、爆発は複数回、周辺住宅地に大きな被害、1938年設立・軍事用と民間用） https://news.yahoo.co.jp/articles/df8bc9ec9c87dedfbb01056a25c4a42c9f2e7d64",
+   "CNN.co.jp 2026-12-12 17:09（12日未明、プルバ・イスクラの工場、少なくとも600人負傷、死者も、原因不明、内務省緊急事態部門トップが「町の広い範囲に被害」） https://news.yahoo.co.jp/articles/d859b19135d9521b9e06f1c9f11e85d5085d6bfb",
+   "AFPBB News 2026-12-12 17:04（オブレノバツ市が非常事態宣言・住民に避難、病院に約300人） https://www.afpbb.com/articles/-/3667052",
+   "CBS News/AP 2026-12-12（Prva Iskra Baric、1938年設立、600人以上負傷、町全体に避難、高性能爆薬の独自技術、病院に数百人、原因未確定、Causic氏「被害を受けなかった家はほとんどない」） https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
+   "Al Jazeera 2026-12-12（非常事態宣言、避難、病院に数百人、Several dead） https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents"
+  ],
+  "video": "news/20261212/1915_news_1212_1915_serbia.mp4",
+  "duration": 63.8,
+  "metricool": "ok（id=465054321。20:02 予約、TikTok・YouTube・Instagram）",
+  "images": "Flow 3枚（受け渡し 20261212_1921。病院の画像は人物の顔が判別できないよう全体をぼかし）"
  }
 ]
