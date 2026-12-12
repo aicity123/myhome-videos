@@ -980,5 +980,29 @@
   ],
   "account": "金のなるき",
   "metricool": "ok id=465584406（12:15予約。TikTok・YouTubeとも PENDING）"
+ },
+ {
+  "date": "2026-12-13",
+  "slot": "1900",
+  "id": "kane_koteihi_junban",
+  "topic": "節約しているのに出費が多い→通帳やカードの明細を1か月分ひらき、毎月同じ額が出ていくものに印をつけ、1つだけプランや契約を確かめる（総務省 家計調査2025年平均・二人以上の世帯：通信11,672円・光熱・水道24,547円／月。仮の例：月3,000円下げれば1年3万6千円・5年18万円）",
+  "source_url": "https://www.stat.go.jp/data/kakei/sokuhou/tsuki/pdf/fies_gaikyo2025.pdf",
+  "theme": "noir",
+  "variant": {
+   "hook": 2,
+   "compare": 0,
+   "steps": 0,
+   "thumb": 0
+  },
+  "vis": [
+   "hook",
+   "split",
+   "bars",
+   "line",
+   "checklist",
+   "end"
+  ],
+  "account": "金のなるき",
+  "metricool": "ok id=465596482（19:00予約。TikTok・YouTubeとも PENDING）"
  }
 ]
