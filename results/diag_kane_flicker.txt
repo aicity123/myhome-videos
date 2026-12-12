@@ -1,0 +1,90 @@
+chrome: Google Chrome for Testing 158.0.8127.107 
+which: /usr/bin/google-chrome
+nproc: 2
+               total        used        free      shared  buff/cache   available
+Mem:            8023         455        6742          15        1075        7567
+35
++ echo '== A 今の設定 concurrency=2 | args: --concurrency=2 | rc=0'
+== A 今の設定 concurrency=2 | args: --concurrency=2 | rc=0
++ '[' -f /tmp/d.mp4 ']'
++ python3 /home/claude/diagrun/chk.py /tmp/d.mp4
++ head -1
+frames 300 horizon median 20.0 dropouts 114 min 7.2 | progress-bar min/median 9.8 11.1
++ python3 /home/claude/diagrun/deflicker_old.py /tmp/d.mp4 /tmp/d2.mp4
+{"bad": 3, "frames": [56, 110, 289]}
++ python3 /home/claude/diagrun/flicker2.py /tmp/d.mp4
++ cut -c1-90
+{"flicker_frames": 179, "flicker_blocks": 7336, "total": 300, "worst": [[194, 111], [89, 1
++ echo '== B concurrency=1 | args: --concurrency=1 | rc=0'
+== B concurrency=1 | args: --concurrency=1 | rc=0
++ '[' -f /tmp/d.mp4 ']'
++ python3 /home/claude/diagrun/chk.py /tmp/d.mp4
++ head -1
+frames 300 horizon median 20.0 dropouts 0 min 19.9 | progress-bar min/median 10.6 11.1
++ python3 /home/claude/diagrun/deflicker_old.py /tmp/d.mp4 /tmp/d2.mp4
+{"bad": 0, "frames": []}
++ python3 /home/claude/diagrun/flicker2.py /tmp/d.mp4
++ cut -c1-90
+{"flicker_frames": 0, "flicker_blocks": 0, "total": 300, "worst": []}
++ echo '== C gl=swiftshader c2 | args: --concurrency=2 --gl=swiftshader | rc=0'
+== C gl=swiftshader c2 | args: --concurrency=2 --gl=swiftshader | rc=0
++ '[' -f /tmp/d.mp4 ']'
++ python3 /home/claude/diagrun/chk.py /tmp/d.mp4
++ head -1
+frames 300 horizon median 19.9 dropouts 115 min 8.4 | progress-bar min/median 10.5 11.1
++ python3 /home/claude/diagrun/deflicker_old.py /tmp/d.mp4 /tmp/d2.mp4
+{"bad": 0, "frames": []}
++ python3 /home/claude/diagrun/flicker2.py /tmp/d.mp4
++ cut -c1-90
+{"flicker_frames": 191, "flicker_blocks": 10324, "total": 300, "worst": [[120, 132], [128,
++ echo '== D gl=swangle c2 | args: --concurrency=2 --gl=swangle | rc=0'
+== D gl=swangle c2 | args: --concurrency=2 --gl=swangle | rc=0
++ '[' -f /tmp/d.mp4 ']'
++ python3 /home/claude/diagrun/chk.py /tmp/d.mp4
++ head -1
+frames 300 horizon median 19.9 dropouts 127 min 7.2 | progress-bar min/median 9.8 11.1
++ python3 /home/claude/diagrun/deflicker_old.py /tmp/d.mp4 /tmp/d2.mp4
+{"bad": 5, "frames": [74, 160, 220, 224, 275]}
++ python3 /home/claude/diagrun/flicker2.py /tmp/d.mp4
++ cut -c1-90
+{"flicker_frames": 199, "flicker_blocks": 9836, "total": 300, "worst": [[134, 122], [263, 
++ echo '== E gl=angle c2 | args: --concurrency=2 --gl=angle | rc=0'
+== E gl=angle c2 | args: --concurrency=2 --gl=angle | rc=0
++ '[' -f /tmp/d.mp4 ']'
++ python3 /home/claude/diagrun/chk.py /tmp/d.mp4
++ head -1
+frames 300 horizon median 19.9 dropouts 113 min 7.2 | progress-bar min/median 9.8 11.1
++ python3 /home/claude/diagrun/deflicker_old.py /tmp/d.mp4 /tmp/d2.mp4
+{"bad": 3, "frames": [28, 119, 207]}
++ python3 /home/claude/diagrun/flicker2.py /tmp/d.mp4
++ cut -c1-90
+{"flicker_frames": 211, "flicker_blocks": 9689, "total": 300, "worst": [[69, 110], [68, 10
++ echo '== F gl=angle-egl c2 | args: --concurrency=2 --gl=angle-egl | rc=0'
+== F gl=angle-egl c2 | args: --concurrency=2 --gl=angle-egl | rc=0
++ '[' -f /tmp/d.mp4 ']'
++ python3 /home/claude/diagrun/chk.py /tmp/d.mp4
++ head -1
+frames 300 horizon median 19.9 dropouts 106 min 7.2 | progress-bar min/median 9.8 11.1
++ python3 /home/claude/diagrun/deflicker_old.py /tmp/d.mp4 /tmp/d2.mp4
+{"bad": 7, "frames": [64, 104, 119, 155, 188, 238, 259]}
++ python3 /home/claude/diagrun/flicker2.py /tmp/d.mp4
++ cut -c1-90
+{"flicker_frames": 184, "flicker_blocks": 5622, "total": 300, "worst": [[53, 91], [102, 89
++ echo '== G jpeg-quality100 image-format=png c2 | args: --concurrency=2 --image-format=png | rc=0'
+== G jpeg-quality100 image-format=png c2 | args: --concurrency=2 --image-format=png | rc=0
++ '[' -f /tmp/d.mp4 ']'
++ python3 /home/claude/diagrun/chk.py /tmp/d.mp4
++ head -1
+frames 300 horizon median 20.0 dropouts 83 min 7.1 | progress-bar min/median 9.1 10.5
++ python3 /home/claude/diagrun/deflicker_old.py /tmp/d.mp4 /tmp/d2.mp4
+{"bad": 2, "frames": [45, 283]}
++ python3 /home/claude/diagrun/flicker2.py /tmp/d.mp4
++ cut -c1-90
+{"flicker_frames": 154, "flicker_blocks": 5776, "total": 300, "worst": [[263, 127], [264, 
++ echo '== H headless-shell mode c2 (chrome-mode指定なし) | args: --concurrency=2 --chrome-mode=headless-shell | rc=1'
+== H headless-shell mode c2 (chrome-mode指定なし) | args: --concurrency=2 --chrome-mode=headless-shell | rc=1
++ '[' -f /tmp/d.mp4 ']'
++ tail -3 /tmp/d.log
+    at Object.getValue (/home/claude/studio/tour/node_modules/@remotion/renderer/dist/options/chrome-mode.js:26:23)
+    at render (/home/claude/studio/tour/node_modules/@remotion/cli/dist/render.js:133:41)
+    at cli (/home/claude/studio/tour/node_modules/@remotion/cli/dist/index.js:119:39)
