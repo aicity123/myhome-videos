@@ -1004,5 +1004,29 @@
   ],
   "account": "金のなるき",
   "metricool": "ok id=465596482（19:00予約。TikTok・YouTubeとも PENDING）"
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "0730",
+  "id": "kane_kyuyo_tenbiki",
+  "topic": "給与明細、手取りしか見ていない→天引きの欄（厚生年金・健康保険・雇用保険・子ども・子育て支援金）を1つずつ確かめ、変わった月をメモ（標準報酬月額30万円・協会けんぽ東京都・40歳未満・令和8年度：厚生年金27,450円・健康保険14,775円・支援金345円・雇用保険1,500円、計44,070円。支援金は令和8年4月分から、雇用保険の労働者負担は令和8年4月から5/1,000）",
+  "source_url": "https://www.kyoukaikenpo.or.jp/assets/R8_13tokyo.pdf",
+  "theme": "noir",
+  "variant": {
+   "hook": 2,
+   "compare": 0,
+   "steps": 0,
+   "thumb": 0
+  },
+  "vis": [
+   "hook",
+   "bars",
+   "timeline",
+   "myth",
+   "checklist",
+   "end"
+  ],
+  "account": "金のなるき",
+  "metricool": "ok id=466715754（7:30予約。TikTok・YouTubeとも）"
  }
 ]
