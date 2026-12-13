@@ -1052,5 +1052,29 @@
   ],
   "account": "金のなるき",
   "metricool": "ok id=466728684（12:15予約。TikTok・YouTubeとも）"
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "1900",
+  "id": "kane_teiki_kounyu",
+  "topic": "お試しのつもりが定期購入だった→注文を確定する前の最終確認画面で「定期購入が条件か」「支払いの総額」「解約の連絡手段と条件」を見て、画面を保存。困ったら188（国民生活センター：通信販売の定期購入の相談 2023年80,315件→2024年89,401件→2025年93,065件、PIO-NET 2026年5月31日現在。改正特商法 2022年6月1日施行で誤認による申込みは取消し可）",
+  "source_url": "https://www.kokusen.go.jp/soudan_topics/data/subscription_traps.html",
+  "theme": "noir2",
+  "variant": {
+   "hook": 2,
+   "compare": 0,
+   "steps": 0,
+   "thumb": 1
+  },
+  "vis": [
+   "hook",
+   "story",
+   "line",
+   "zoom",
+   "checklist",
+   "end"
+  ],
+  "account": "金のなるき",
+  "metricool": "ok id=466739368（19:00予約。TikTok・YouTubeとも）"
  }
 ]
