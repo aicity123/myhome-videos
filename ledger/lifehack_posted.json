@@ -1028,5 +1028,29 @@
   ],
   "account": "金のなるき",
   "metricool": "ok id=466715754（7:30予約。TikTok・YouTubeとも）"
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "1215",
+  "id": "kane_bukka_kaeru_ryou",
+  "topic": "貯金は減っていないのに暮らしが苦しい→物価で「買える量」が減ると知り、お金を使う時期（1年以内に使う／当面使わない）で分けて、置き場所は公的な情報で調べる（消費者物価指数 総合 2020年＝100→2025年平均111.9＝総務省統計局 2026年1月23日公表。1万円→約1万1,190円。仮に年3％上昇なら100万円の購買力は10年で約74万円分）",
+  "source_url": "https://www.stat.go.jp/data/cpi/sokuhou/nen/index-z.htm",
+  "theme": "noir",
+  "variant": {
+   "hook": 2,
+   "compare": 0,
+   "steps": 0,
+   "thumb": 0
+  },
+  "vis": [
+   "hook",
+   "bars",
+   "line",
+   "split",
+   "checklist",
+   "end"
+  ],
+  "account": "金のなるき",
+  "metricool": "ok id=466728684（12:15予約。TikTok・YouTubeとも）"
  }
 ]
